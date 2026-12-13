@@ -13,7 +13,7 @@
 # 官网的 relay/install.sh 由 marketing/site/build.mjs 从这里拷过去，发布后 pocketdesk-relay update 才拿得到
 set -euo pipefail
 
-RELAY_SCRIPT_VERSION="2026.12.06.3"
+RELAY_SCRIPT_VERSION="2026.12.13.1"
 HEADSCALE_VERSION="0.29.8"
 DERPER_VERSION="1.104.5"    # 和 PocketDesk 两端用的 Tailscale 同一个版本
 GO_VERSION="1.27.4"         # 编 derper 用，编完删掉
@@ -270,12 +270,12 @@ logtail:
 taildrop:
   enabled: false
 EOF
-    # 每台设备只能连自己账号下设备上 PocketDesk 的两个端口（7690 配对、7691 远程控制），别的一概不通
+    # 每台设备只能连自己账号下设备上 PocketDesk 的端口（TCP 7690 配对、7691 远程控制，UDP 7700-7799 画面），别的一概不通
     cat > "$CONF/policy.hujson" <<'EOF'
-// PocketDesk 中继服务：设备之间只放行 PocketDesk 的两个端口
+// PocketDesk 中继服务：设备之间只放行 PocketDesk 的端口
 {
   "grants": [
-    {"src": ["autogroup:member"], "dst": ["autogroup:self"], "ip": ["tcp:7690-7691"]},
+    {"src": ["autogroup:member"], "dst": ["autogroup:self"], "ip": ["tcp:7690-7691", "udp:7700-7799"]},
   ],
 }
 EOF
