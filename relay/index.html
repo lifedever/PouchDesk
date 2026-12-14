@@ -113,6 +113,7 @@
       <h2 id="security">安全</h2>
       <p>中继服务部署在自己的服务器上，数据不经过 PocketDesk 或其他第三方的服务器。</p>
       <ul class="doc-list"><li>画面、键鼠操作和文件在手机与电脑之间端到端加密，经服务器转发时服务器无法读取内容</li><li>服务器信息包含管理钥匙，不要发给他人。设备从「我的设备」移除后，无法再使用这个中继</li><li>加入的设备之间只开放 PocketDesk 的连接端口，连接后还要核对配对时的证书</li><li>设备按公钥核对服务器身份，其他服务器无法冒充</li></ul>
+      <p>中继服务的源码公开在 GitHub，Docker 镜像带构建来源证明，可以核对镜像由公开的源码构建： <a href="https://github.com/lifedever/PocketDesk-Relay">github.com/lifedever/PocketDesk-Relay</a></p>
 
       <h2 id="faq">常见问题</h2>
       <h3>一定要部署中继服务吗？</h3><p>只在局域网使用时不需要。手机和电脑都装了 Tailscale App 时，不在同一个局域网也能通过它连接，PocketDesk 中显示为「其他网络」。</p><h3>需要域名和 HTTPS 证书吗？</h3><p>不需要。中继服务使用公网 IP 和安装时生成的自签证书，设备按服务器信息中的证书指纹和公钥核对。</p><h3>服务器公网 IP 变了怎么办？</h3><p>运行 sudo pocketdesk-relay address &lt;新 IP&gt;。服务器信息随之改变，在一台电脑上移除这个中继，用新的服务器信息重新添加。重新运行安装命令时会检测公网 IP，有变化会提示。</p><h3>中继服务需要更新吗？</h3><p>运行 sudo pocketdesk-relay update 检查并更新到最新版本；用 Docker 安装的，运行 docker compose pull &amp;&amp; docker compose up -d。服务器信息和加入的设备不变，更新时中继服务重启几秒，已连接的设备自动重连。</p><h3>可以部署几个中继？</h3><p>数量不限。每台服务器安装一套，相互独立；一个中继不可用时，手机自动切换到另一个。</p><h3>需要 Docker 吗？</h3><p>不需要。安装脚本把两个程序安装为系统服务，开机自动启动，异常退出后自动重启。服务器装了 Docker 也可以用镜像运行，见「用 Docker 安装」。</p>
