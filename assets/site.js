@@ -1,4 +1,4 @@
-// PocketDesk 官网交互（中英文共用）：版本号和下载按钮、录屏进入视口才加载和播放、拷贝命令、记住语言
+// PouchDesk 官网交互（中英文共用）：版本号和下载按钮、录屏进入视口才加载和播放、拷贝命令、记住语言
 const base = new URL('..', document.currentScript.src)
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)')
 

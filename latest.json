@@ -2,11 +2,11 @@
   "version": "0.2.1",
   "notes_zh": "- **新增** 中继：在主界面左侧「中继」页添加自己部署的中继服务，手机不在同一个 Wi-Fi 时经它连接电脑，能直连时画面不经过服务器。部署教程见官网「中继服务」\n- **新增** 这台电脑当中继：一直开着、能从外面访问的电脑可以自己当中继，支持公网 IPv6\n- **新增** 「设备」页可以给手机重命名\n- **优化** 聚焦时切换窗口，等窗口摆好再显示，看不到改大小的过程\n- **优化** 菜单：按住 ⌥ 才出现的项不再重复显示；方向键、fn 组合键的快捷键显示正确\n- **优化** 远程画面里能看到这台电脑上 PocketDesk 自己的窗口\n- **变化** 去掉内置 Tailscale 的登录，改用自己部署的中继服务；电脑和手机都装了 Tailscale App 时照样能连接\n- **注意** 从 0.2.0 自动更新上来的，要用「这台电脑当中继」需到官网重新下载安装一次",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PocketDesk/downloads/PocketDesk-0.2.1-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PocketDesk-0.2.1-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://www.lifedever.com/PocketDesk/downloads/PocketDesk-0.2.1-arm64.dmg",
+      "url": "https://www.lifedever.com/PouchDesk/downloads/PocketDesk-0.2.1-arm64.dmg",
       "size": 46646992,
       "sha256": "d32a6834aec757c7b6827c55ae83bb56a9bdba6298806a653afb52245494abb6"
     }

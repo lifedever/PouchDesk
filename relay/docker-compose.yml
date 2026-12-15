@@ -1,19 +1,19 @@
-# PocketDesk 中继服务（Docker）
+# PouchDesk 中继服务（Docker）
 #
-#   docker compose up -d && docker exec pocketdesk-relay pocketdesk-relay info
-#   （info 等中继启动完成再显示服务器信息，在电脑上添加中继时粘贴；之后再看：docker exec -it pocketdesk-relay pocketdesk-relay info）
+#   docker compose up -d && docker exec pouchdesk-relay pouchdesk-relay info
+#   （info 等中继启动完成再显示服务器信息，在电脑上添加中继时粘贴；之后再看：docker exec -it pouchdesk-relay pouchdesk-relay info）
 #
 # 云服务器要在安全组（防火墙）里放开入方向 TCP 50080、TCP 50443、UDP 3478。
-# 配置、证书、钥匙、设备登记都在数据卷 pocketdesk-relay 里，更新镜像、重建容器后服务器信息不变。
+# 配置、证书、钥匙、设备登记都在数据卷 pouchdesk-relay 里，更新镜像、重建容器后服务器信息不变。
 services:
   relay:
-    image: ghcr.io/lifedever/pocketdesk-relay:latest
-    container_name: pocketdesk-relay
+    image: ghcr.io/lifedever/pouchdesk-relay:latest
+    container_name: pouchdesk-relay
     restart: unless-stopped
     # 用服务器自己的网络：打洞探测要看到真实地址，IPv6 也要
     network_mode: host
     volumes:
-      - pocketdesk-relay:/data
+      - pouchdesk-relay:/data
     # 都可以不写，写了每次启动都按它
     # environment:
     #   PD_ADDRESS: "203.0.113.10"     # 电脑、手机访问这台服务器用的 IP，默认自动检测
@@ -22,5 +22,5 @@ services:
     #   PD_STUN_PORT: "3478"
 
 volumes:
-  pocketdesk-relay:
-    name: pocketdesk-relay
+  pouchdesk-relay:
+    name: pouchdesk-relay
