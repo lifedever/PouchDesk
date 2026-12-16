@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
+<title>PouchDesk 隐私政策</title>
+<meta name="description" content="PouchDesk 不收集个人数据：没有账号、统计和崩溃上报，数据只在你自己的设备之间传输。">
+<link rel="canonical" href="https://www.lifedever.com/PouchDesk/privacy/">
+<link rel="alternate" hreflang="zh-Hans" href="https://www.lifedever.com/PouchDesk/privacy/">
+<link rel="alternate" hreflang="en" href="https://www.lifedever.com/PouchDesk/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://www.lifedever.com/PouchDesk/privacy/">
+<meta property="og:title" content="PouchDesk 隐私政策">
+<meta property="og:description" content="PouchDesk 不收集个人数据：没有账号、统计和崩溃上报，数据只在你自己的设备之间传输。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.lifedever.com/PouchDesk/privacy/">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/site.css?v=dbd1e1bfe2">
+<script>
+  // 不支持 popover 的浏览器（旧版微信内置浏览器等）：语言下拉由 site.js 自己开关，先标出来，样式里一开始就收着
+  if (!HTMLElement.prototype.hasOwnProperty('popover')) document.documentElement.classList.add('no-popover');
+</script>
+<script>
+  // 第一次来、系统语言不是中文：跳到英文页（只跳一次；手动切换过就按选的来）
+  try {
+    const chosen = localStorage.getItem('pd-lang');
+    const zh = (navigator.languages || [navigator.language]).some((l) => /^zh\b/i.test(l));
+    if (!chosen && !zh && !/bot|crawl|spider/i.test(navigator.userAgent)) location.replace('../en/privacy/' + location.hash);
+  } catch {}
+</script>
+<script src="../assets/site.js?v=dbd1e1bfe2" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="../"><img src="../assets/icon-256.png" alt="" width="30" height="30"><span>PouchDesk</span></a>
+    <nav class="nav-links" aria-label="PouchDesk">
+      <a href="../#features">功能</a>
+      <a href="../relay/">中继服务</a>
+      <a href="../#security">安全</a>
+      <a href="../#faq">常见问题</a>
+      <a href="https://www.lifedever.com">赞助</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang-switch">
+        <button type="button" class="nav-lang" popovertarget="lang-menu" aria-controls="lang-menu" aria-expanded="false" aria-label="语言：简体中文"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><span>简体中文</span><span class="nav-lang-chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></button>
+        <ul id="lang-menu" class="lang-menu" popover="auto"><li><a href="./" hreflang="zh-CN" lang="zh-CN" data-lang-switch="zh-CN" aria-current="page"><span>简体中文</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></a></li><li><a href="../en/privacy/" hreflang="en" lang="en" data-lang-switch="en"><span>English</span></a></li></ul>
+      </div>
+      <a class="nav-gh" href="https://github.com/lifedever/PouchDesk" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"/></svg></a>
+      <a class="btn btn-sm" href="../#download">下载</a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="doc">
+  <div class="wrap doc-layout">
+    <aside class="doc-toc" aria-label="本页内容"><p>本页内容</p><nav><a href="#data">数据存放在哪里</a><a href="#connect">连接方式</a><a href="#phone">手机 App 使用的权限</a><a href="#computer">电脑客户端使用的权限</a><a href="#update">检查更新</a><a href="#testflight">TestFlight 测试</a><a href="#changes">政策变更</a><a href="#contact">联系</a></nav></aside>
+    <article class="doc-body">
+      <p class="doc-kicker">隐私政策</p>
+      <h1>PouchDesk 隐私政策</h1>
+      <p class="doc-lead">PouchDesk 包括手机 App（iPhone、iPad）和电脑客户端（macOS、Windows）。PouchDesk 不收集、不上传你的个人数据：没有账号，没有统计和崩溃上报，没有广告，也不运营用于连接的服务器。</p>
+      <p>更新日期：2026 年 12 月 16 日</p>
+      <h2 id="data">数据存放在哪里</h2>
+      <ul class="doc-list"><li>「我的设备」名单和每台设备的身份钥匙存在你自己的设备上，设备之间直接同步，名单由设备签名。</li><li>控制记录和统计（控制时长、流量、连接方式）只存在手机上。</li><li>远程画面、键盘和鼠标操作、剪贴板、文件、终端内容只在你的设备之间传输，不经过我们的服务器。</li><li>保存的电脑密码（用于面容 ID 解锁电脑）只存在手机的钥匙串里，每次使用都要验证面容 ID。</li></ul>
+      <h2 id="connect">连接方式</h2>
+      <ul class="doc-list"><li>手机和电脑在同一个局域网时直接连接。</li><li>不在同一个局域网时，经你自己部署的中继服务连接。中继服务由你部署和管理，我们不提供公共中继。设备之间的内容端到端加密，中继服务器看不到内容。</li><li>经你自己安装的 Tailscale App 等其他网络连接时，适用这些服务各自的隐私政策。</li></ul>
+      <h2 id="phone">手机 App 使用的权限</h2>
+      <ul class="doc-list"><li>相机：扫描电脑上显示的二维码；拍照后插到电脑上。</li><li>照片：在「＋」面板中列出最近的照片，轻点的照片发送到你的电脑。</li><li>本地网络：连接同一网络中的电脑。</li><li>面容 ID：解锁电脑、打开 PouchDesk 时验证身份。</li></ul>
+      <h2 id="computer">电脑客户端使用的权限</h2>
+      <ul class="doc-list"><li>屏幕录制、辅助功能：把画面发送给你的设备，执行你的设备发来的键盘和鼠标操作。</li><li>文件和文件夹：你的设备浏览、传输这台电脑上的文件时使用。</li><li>只有已加入「我的设备」的设备，并且这台电脑允许控制时，才能查看画面和操作。</li></ul>
+      <h2 id="update">检查更新</h2>
+      <p>电脑客户端定期从官网读取最新版本信息并下载安装包。官网托管在 GitHub Pages，经 Cloudflare 提供访问，这些服务按各自的政策记录访问日志（如 IP 地址）。可在设置中关闭自动检查更新。</p>
+      <h2 id="testflight">TestFlight 测试</h2>
+      <p>通过 TestFlight 测试时，你在 TestFlight 中提交的反馈、截图和崩溃报告由 Apple 按 TestFlight 的规则提供给开发者。</p>
+      <h2 id="changes">政策变更</h2>
+      <p>本政策变更时更新本页，并修改页首的更新日期。</p>
+      <h2 id="contact">联系</h2>
+      <p>对隐私有疑问，可在 GitHub 提交问题： <a href="https://github.com/lifedever/PouchDesk/issues">github.com/lifedever/PouchDesk/issues</a></p>
+      <p class="doc-back"><a href="../">返回首页<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span class="footer-brand"><img src="../assets/icon-256.png" alt="" width="20" height="20" loading="lazy">© 2026 PouchDesk · lifedever</span>
+    <nav class="footer-links" aria-label="PouchDesk">
+      <a href="https://github.com/lifedever/PouchDesk">GitHub</a>
+      <a href="https://github.com/lifedever/PouchDesk/issues">问题反馈</a>
+      <a href="https://www.lifedever.com">关于作者</a>
+      <a href="../privacy/">隐私政策</a>
+      <a href="../en/privacy/" hreflang="en" lang="en" data-lang-switch="en">English</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
