@@ -1,20 +1,20 @@
 {
-  "version": "0.2.0",
-  "notes_zh": "- **新增** 电脑之间互传文件：主界面「我的设备」里点另一台电脑的「文件」，浏览它的文件，拖进来就拷过去，也可以拷贝到这台电脑；断线后从断开的位置接着传，文件名按对方的系统自动调整\n- **新增** 在资源管理器里右键文件「发送到 › PouchDesk」，发到另一台电脑的「下载」；托盘菜单「剪贴板」可以把文字发到另一台电脑的剪贴板，或拷贝它剪贴板里的文字\n- **新增** 远程控制时的屏幕：可选隐私屏（遮住这台电脑的屏幕）或黑屏，手机上的画面不受影响；手机上也可以为自己这次远程单独选\n- **新增** 适配手机：手机看整块桌面时，桌面按手机的比例排列，结束后分辨率和窗口回到原样\n- **新增** 托盘菜单「允许其他设备控制这台电脑」开关\n- **新增** 设置「接电源时防止自动睡眠」\n- **优化** 网络差时画面卡顿更少，不再来回切换分辨率；画面改用 UDP 传输，丢包时不用等重传\n- **优化** 换网络、断线重连后接着原来的画面，几秒内恢复清晰\n- **优化** 光标由手机直接显示，不用等画面传回来\n- **修复** 添加中继时偶尔整个中继节点退出\n- **变化** 改名为 PouchDesk，新的图标\n- **注意** 和之前的 PocketDesk 不能互相连接：请卸载 PocketDesk 后安装 PouchDesk，手机也要安装新版，重新加入我的设备",
+  "version": "0.2.1",
+  "notes_zh": "- **优化** 托盘菜单「剪贴板」分为「把这台的剪贴板发送到」「拷贝剪贴板自」两组，下面列出电脑\n- **新增** 收发文件时，托盘图标中间的光点变蓝\n- **修复** 不在局域网时，网络卡顿一次后画面帧率一直偏低，网络恢复后也不回升",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-x64-setup.exe",
-      "size": 33361397,
-      "sha256": "52c3a6a7bf37307ae45221b4f582dc63952bea40f4667b035d2ca83981f7300a"
+      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-x64-setup.exe",
+      "size": 33339041,
+      "sha256": "19e129fdc351bb06c236b283b10373372788e7ea2e1e5960c6925234c5321369"
     },
     "arm64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-arm64-setup.exe",
-      "size": 28666142,
-      "sha256": "4bd351f74ed879f7a1cad7f02dde8deff4f389a86bf300f952fdbd4d293ffadb"
+      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-arm64-setup.exe",
+      "size": 28663265,
+      "sha256": "8dcfd7b975e95a4277203ea30bcf51427c818a38910943408c704718dc2bc54e"
     }
   }
 }
