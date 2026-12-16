@@ -6,7 +6,8 @@
   },
   "checksums": {
     "arm64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.0-arm64.dmg",
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.3.0-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.0-arm64.dmg",
       "size": 50592167,
       "sha256": "6f223e611ca37806ab43a11d517da19a41cb28479cc1859c148f81781fa69f5d"
     }

@@ -81,18 +81,23 @@ function enable(a, url) {
   a.removeAttribute('aria-disabled')
 }
 
+// 安装包两处都有：url 是国内下载源（阿里云 OSS，2026-12-16 起：国内直连官网只有十几 KB/s），fallback 是官网自己（海外快）。
+// 中文页给国内的，英文页给官网的
+const english = document.documentElement.lang.startsWith('en')
+const pick = (entry) => (english ? entry?.fallback : null) ?? entry?.url
+
 const latest = (name) => fetch(new URL(`${name}?t=${Date.now()}`, base), { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null)
 
 latest('latest.json').then((info) => {
-  const url = info?.checksums?.arm64?.url ?? info?.downloads?.arm64
+  const url = pick(info?.checksums?.arm64) ?? info?.downloads?.arm64
   if (!info?.version || !url) return
   builds.mac = { url, version: info.version }
   showDownloads()
 })
 
 latest('latest-windows.json').then(async (info) => {
-  const x64 = info?.checksums?.x64?.url
-  const arm = info?.checksums?.arm64?.url
+  const x64 = pick(info?.checksums?.x64)
+  const arm = pick(info?.checksums?.arm64)
   if (!info?.version || !x64) return
   // Chrome、Edge 能读出电脑架构，ARM 电脑的左边按钮直接给 ARM64 包；读不出（Firefox 等）给 x64，ARM64 在下拉里
   if (onWindows) {

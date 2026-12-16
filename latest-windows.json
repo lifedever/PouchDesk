@@ -7,12 +7,14 @@
   },
   "checksums": {
     "x64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-x64-setup.exe",
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-x64-setup.exe",
       "size": 33339041,
       "sha256": "19e129fdc351bb06c236b283b10373372788e7ea2e1e5960c6925234c5321369"
     },
     "arm64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-arm64-setup.exe",
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.1-windows-arm64-setup.exe",
       "size": 28663265,
       "sha256": "8dcfd7b975e95a4277203ea30bcf51427c818a38910943408c704718dc2bc54e"
     }
