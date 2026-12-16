@@ -1,20 +1,20 @@
 {
-  "version": "0.1.2",
-  "notes_zh": "- **新增** 拷贝到其他电脑：两台 Windows 电脑之间也可以拷贝，文件在两台电脑之间直接传输，不经过手机\n- **优化** 「我的设备」的变化也经中继同步到其他电脑\n- **修复** 从「我的设备」移除时没有开着的电脑，再打开后仍显示已加入\n- **修复** 添加中继时，粘贴的服务器信息中有换行时无法识别",
+  "version": "0.2.0",
+  "notes_zh": "- **新增** 电脑之间互传文件：主界面「我的设备」里点另一台电脑的「文件」，浏览它的文件，拖进来就拷过去，也可以拷贝到这台电脑；断线后从断开的位置接着传，文件名按对方的系统自动调整\n- **新增** 在资源管理器里右键文件「发送到 › PouchDesk」，发到另一台电脑的「下载」；托盘菜单「剪贴板」可以把文字发到另一台电脑的剪贴板，或拷贝它剪贴板里的文字\n- **新增** 远程控制时的屏幕：可选隐私屏（遮住这台电脑的屏幕）或黑屏，手机上的画面不受影响；手机上也可以为自己这次远程单独选\n- **新增** 适配手机：手机看整块桌面时，桌面按手机的比例排列，结束后分辨率和窗口回到原样\n- **新增** 托盘菜单「允许其他设备控制这台电脑」开关\n- **新增** 设置「接电源时防止自动睡眠」\n- **优化** 网络差时画面卡顿更少，不再来回切换分辨率；画面改用 UDP 传输，丢包时不用等重传\n- **优化** 换网络、断线重连后接着原来的画面，几秒内恢复清晰\n- **优化** 光标由手机直接显示，不用等画面传回来\n- **修复** 添加中继时偶尔整个中继节点退出\n- **变化** 改名为 PouchDesk，新的图标\n- **注意** 和之前的 PocketDesk 不能互相连接：请卸载 PocketDesk 后安装 PouchDesk，手机也要安装新版，重新加入我的设备",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PocketDesk-0.1.2-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PocketDesk-0.1.2-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PocketDesk-0.1.2-windows-x64-setup.exe",
-      "size": 32888616,
-      "sha256": "3297c5010183d29a1904804a1b83b1bdbeb1c5e6f0abfa48c1afb4976f2fda4e"
+      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-x64-setup.exe",
+      "size": 33361397,
+      "sha256": "52c3a6a7bf37307ae45221b4f582dc63952bea40f4667b035d2ca83981f7300a"
     },
     "arm64": {
-      "url": "https://www.lifedever.com/PouchDesk/downloads/PocketDesk-0.1.2-windows-arm64-setup.exe",
-      "size": 28270885,
-      "sha256": "a378a0b9a2995b3f7b03a875010f70d88bc7a66c78d34b67172d125f0f398e23"
+      "url": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.0-windows-arm64-setup.exe",
+      "size": 28666142,
+      "sha256": "4bd351f74ed879f7a1cad7f02dde8deff4f389a86bf300f952fdbd4d293ffadb"
     }
   }
 }
