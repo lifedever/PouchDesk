@@ -1,15 +1,15 @@
 {
-  "version": "0.3.1",
-  "notes_zh": "- **修复** 网络短暂波动后，仍能操作电脑，但远程画面一直停在同一帧\n- **优化** 下载更新中断后自动续传，下载失败时自动切换下载源\n- **新增** 收到文件时显示通知并打开所在文件夹，可在设置中关闭自动打开\n- **新增** 在菜单栏的「最近传输」中查看收到的文件\n- **变化** 拖移文件时默认隐藏投送托盘，仍可将文件拖到菜单栏图标上投送",
+  "version": "0.3.2",
+  "notes_zh": "- **修复** 在手机上轻点 Chrome 地址栏或网页输入框时，键盘有时不会自动弹出",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.1-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.2-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.3.1-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.1-arm64.dmg",
-      "size": 50779772,
-      "sha256": "813fca4f9cd237c204967029323fb402bda0e48a9067a2f652b1d50feaf68640"
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.3.2-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.2-arm64.dmg",
+      "size": 50787519,
+      "sha256": "8ef7e6fae4461a2a022d4b77e72fa56620cbdc5ecf65dffb7b0a2b5e96c0e1f1"
     }
   }
 }
