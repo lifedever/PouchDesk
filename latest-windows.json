@@ -1,22 +1,22 @@
 {
-  "version": "0.2.3",
-  "notes_zh": "- **修复** 在手机上轻点 Chrome 地址栏或网页输入框时，键盘有时不会自动弹出",
+  "version": "0.3.0",
+  "notes_zh": "- **新增** 在「我的设备」中观看或控制另一台 Mac 或 Windows 电脑，支持卡片和列表视图\n- **新增** 每台远程电脑都有独立的任务栏图标，全屏时可隐藏工具栏\n- **新增** 支持键盘接管、快捷键映射和本机或远程输入法\n- **新增** 通过侧栏的「问题反馈」打开 GitHub Issues\n- **优化** 改善远程鼠标跟随、设备预览和直连无画面时的中继切换\n- **修复** 手机或平板返回同一远程页面后，可能意外进入观看模式或丢失适配布局",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.3-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.3-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.0-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.0-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.2.3-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.3-windows-x64-setup.exe",
-      "size": 33443212,
-      "sha256": "253e6e6aabc62f814ee229f4c59a644ffc7517017848d27fab16b247edcc461f"
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.3.0-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.0-windows-x64-setup.exe",
+      "size": 33601697,
+      "sha256": "3cb099d12c74943829fd34ccd19e4bd1a9b166fa357593a74c0429e115ebae82"
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.2.3-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.2.3-windows-arm64-setup.exe",
-      "size": 28753126,
-      "sha256": "81a8fdcf82b7d3675850242c3d2dcaad0327b806f079e7c381beac78bb0c20d1"
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.3.0-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.0-windows-arm64-setup.exe",
+      "size": 28882258,
+      "sha256": "13f99c4435ea6f780cd200ec5ae9ef1efecd98e6805852e9d5e2450a6a071b0a"
     }
   }
 }
