@@ -1,15 +1,15 @@
 {
-  "version": "0.3.2",
-  "notes_zh": "- **修复** 在手机上轻点 Chrome 地址栏或网页输入框时，键盘有时不会自动弹出",
+  "version": "0.4.0",
+  "notes_zh": "- **新增** 在「我的设备」中观看或控制另一台 Mac 或 Windows 电脑，支持卡片和列表视图\n- **新增** 每台远程电脑都有独立的程序坞图标，全屏时可隐藏工具栏\n- **新增** 支持键盘接管、快捷键映射和本机或远程输入法\n- **新增** 通过侧栏的「问题反馈」打开 GitHub Issues\n- **优化** 改善远程鼠标跟随、设备预览和直连无画面时的中继切换\n- **修复** 手机或平板返回同一远程页面后，可能意外进入观看模式或丢失适配布局",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.2-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.0-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.3.2-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.3.2-arm64.dmg",
-      "size": 50787519,
-      "sha256": "8ef7e6fae4461a2a022d4b77e72fa56620cbdc5ecf65dffb7b0a2b5e96c0e1f1"
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.0-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.0-arm64.dmg",
+      "size": 51833390,
+      "sha256": "a9746b1bb872ffa89f3cea5552bec0972ff330dc061faa0ea0d9bb6c3ffcc451"
     }
   }
 }
