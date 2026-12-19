@@ -113,42 +113,25 @@ latest('latest-windows.json').then(async (info) => {
 // 微信内置浏览器不能下载安装包：下载按钮下面提示到浏览器里打开
 if (/MicroMessenger/i.test(navigator.userAgent)) for (const tip of document.querySelectorAll('.wechat-tip')) tip.hidden = false
 
-// 录屏：进入视口才加载（data-src）、播放，离开就暂停；「减弱动态效果」时不自动播放。
-// 首屏笔记本和手机两段要一起开始，按所在的舞台分组同时播
-const groups = new Map()
-for (const v of document.querySelectorAll('video[data-src]')) {
-  const box = v.closest('.stage, .panel') ?? v
-  if (!groups.has(box)) groups.set(box, [])
-  groups.get(box).push(v)
-}
-const stopped = new Set()   // 用户按了暂停的，回到视口也不自动播
-const watcher = new IntersectionObserver((entries) => {
-  for (const { target, isIntersecting } of entries) {
-    for (const v of groups.get(target)) {
-      if (!isIntersecting) { v.pause(); continue }
-      if (reduceMotion.matches || stopped.has(target)) continue
-      if (!v.src) { v.src = v.dataset.src; v.load() }
-      v.currentTime = 0
-      v.play().catch(() => {})
-    }
-  }
-}, { threshold: 0.35 })
-for (const box of groups.keys()) watcher.observe(box)
+// 截图仅在可见时切换。手动暂停后，滚回这一区域也保持暂停。
+const watcher = typeof IntersectionObserver === 'undefined' ? null : new IntersectionObserver(entries => {
+  for (const entry of entries) entry.target.classList.toggle('in-view', entry.isIntersecting)
+})
 for (const button of document.querySelectorAll('.vtoggle')) {
   const box = button.closest('.stage, .panel')
-  const sync = (paused) => {
+  if (watcher) watcher.observe(box)
+  else box.classList.add('in-view')
+  let manuallyPaused = false
+  const sync = paused => {
+    box.classList.toggle('playing', !paused)
     button.toggleAttribute('data-paused', paused)
     button.setAttribute('aria-label', paused ? button.dataset.play : button.dataset.pause)
   }
-  if (reduceMotion.matches) sync(true)
+  sync(reduceMotion.matches)
+  reduceMotion.addEventListener?.('change', () => sync(reduceMotion.matches || manuallyPaused))
   button.addEventListener('click', () => {
-    const videos = groups.get(box) ?? []
-    const pause = !button.hasAttribute('data-paused')
-    if (pause) { stopped.add(box); for (const v of videos) v.pause() } else {
-      stopped.delete(box)
-      for (const v of videos) { if (!v.src) { v.src = v.dataset.src; v.load() } v.play().catch(() => {}) }
-    }
-    sync(pause)
+    manuallyPaused = !button.hasAttribute('data-paused')
+    sync(manuallyPaused)
   })
 }
 

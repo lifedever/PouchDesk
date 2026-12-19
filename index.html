@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
-<title>PouchDesk — 集中管理你自己的设备</title>
-<meta name="description" content="集中管理你自己的电脑、手机和平板。在任意一台设备上查看和操作你的电脑。没有账号，不经过 PouchDesk 的服务器。">
+<title>PouchDesk — 用手机远程操作自己的电脑</title>
+<meta name="description" content="在 iPhone 和 iPad 上远程操作 Mac 和 Windows 电脑。聚焦单个窗口，用放大镜选字，也可以直接打开终端。">
 <link rel="canonical" href="https://www.lifedever.com/PouchDesk/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.lifedever.com/PouchDesk/">
 <link rel="alternate" hreflang="en" href="https://www.lifedever.com/PouchDesk/en/">
 <link rel="alternate" hreflang="x-default" href="https://www.lifedever.com/PouchDesk/">
-<meta property="og:title" content="PouchDesk — 集中管理你自己的设备">
-<meta property="og:description" content="集中管理你自己的电脑、手机和平板。在任意一台设备上查看和操作你的电脑。没有账号，不经过 PouchDesk 的服务器。">
+<meta property="og:title" content="PouchDesk — 用手机远程操作自己的电脑">
+<meta property="og:description" content="在 iPhone 和 iPad 上远程操作 Mac 和 Windows 电脑。聚焦单个窗口，用放大镜选字，也可以直接打开终端。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.lifedever.com/PouchDesk/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/site.css?v=0bbe6aff07">
+<link rel="stylesheet" href="assets/site.css?v=46b3ad0fae">
 <script>
   // 不支持 popover 的浏览器（旧版微信内置浏览器等）：语言下拉由 site.js 自己开关，先标出来，样式里一开始就收着
   if (!HTMLElement.prototype.hasOwnProperty('popover')) document.documentElement.classList.add('no-popover');
@@ -29,7 +29,7 @@
     if (!chosen && !zh && !/bot|crawl|spider/i.test(navigator.userAgent)) location.replace('en/' + location.hash);
   } catch {}
 </script>
-<script src="assets/site.js?v=0bbe6aff07" defer></script>
+<script src="assets/site.js?v=46b3ad0fae" defer></script>
 </head>
 <body>
 
@@ -57,9 +57,9 @@
 <main id="top">
   <section class="hero">
     <div class="wrap hero-text">
-      <span class="badge"><span class="badge-dot"></span>Mac + Windows + iPhone</span>
-      <h1>集中管理<br>你自己的所有设备</h1>
-      <p class="hero-desc">手机、平板和电脑加入「我的设备」后，在任意一台上查看和操作你的电脑。同一个局域网里直接连接，其他网络经你自己部署的中继服务连接。</p>
+      <span class="badge"><span class="badge-dot"></span>Mac · Windows · iPhone · iPad</span>
+      <h1>你的电脑，<br>都在手机上</h1>
+      <p class="hero-desc">打开「我的设备」，选一台电脑。可以看整个桌面，也可以把正在用的窗口单独铺满手机屏幕。</p>
       <div class="hero-actions">
         <a class="btn dl-mobile" href="https://testflight.apple.com/join/TSpAkfD1">下载 iPhone / iPad 版 · TestFlight</a>
         <div class="dl">
@@ -74,19 +74,18 @@
     </div>
     <div class="wrap">
       <div class="stage">
-        <div class="laptop"><div class="lid"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>演示录屏即将上线</span></div></div><div class="base"></div></div>
-        <div class="phone"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-home.webp" alt="我的设备" loading="eager" width="1260" height="2736"></div></div><div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-cc.webp" alt="控制中心" loading="eager" width="1260" height="2736"><img class="demo motion" src="assets/screens/zh-base.webp" alt="" loading="eager" width="1260" height="2736"></div></div><div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-term.webp" alt="终端" loading="eager" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="暂停" data-pause="暂停" data-play="播放"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
     <div class="wrap">
-      <ul class="facts"><li><strong>我的设备</strong><span>不用逐台配对</span></li><li><strong>局域网直连</strong><span>在家不经过服务器</span></li><li><strong>自建中继</strong><span>其他网络也能连接</span></li><li><strong>没有账号</strong><span>不经过 PouchDesk 的服务器</span></li></ul>
+      <ul class="facts"><li><strong>我的设备</strong><span>新设备只需确认一次</span></li><li><strong>局域网直连</strong><span>画面直接传到手机</span></li><li><strong>自建中继</strong><span>其他网络也能连接</span></li><li><strong>无需注册</strong><span>设备名单保存在本机</span></li></ul>
     </div>
   </section>
 
   <section class="devices" id="features">
     <div class="wrap">
-      <header class="section-head"><p class="eyebrow">我的设备</p><h2>电脑、手机、平板，<br>在同一个列表里</h2><p class="section-desc">每台设备上看到的是同一份「我的设备」：哪台在线、经哪种方式连接、哪台正在控制。没有账号，列表只保存在你的设备上。</p></header>
+      <header class="section-head"><p class="eyebrow">我的设备</p><h2>新设备只需加入一次</h2><p class="section-desc">比如家里有两台电脑。换了手机，只需在其中一台上确认，另一台也会认得这部手机。</p></header>
       <ul class="devices-grid"><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="10" height="18" rx="2"/><path d="M8 17.5h.01M19 9v6M16 12h6"/></svg></span><h3>加入</h3><p>新设备加入时，需要在一台已加入的设备上确认。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="10" height="18" rx="2"/><path d="M8 17.5h.01M16 12h6"/></svg></span><h3>移除</h3><p>设备从「我的设备」移除后，所有设备都不再信任它。手机丢失时，在任意一台设备上移除。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.8"/><rect x="3" y="13.5" width="18" height="7" rx="1.8"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></span><h3>中继</h3><p>中继服务在一台电脑上添加，所有设备共用。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="16.5" cy="12" r="2.6" fill="currentColor"/></svg></span><h3>允许控制</h3><p>每台电脑单独设置是否允许其他设备控制它。</p></li></ul>
     </div>
   </section>
@@ -94,14 +93,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">精确操作</p>
-        <h2>长按放大，<br>对准了再松手</h2>
-        <p class="chapter-desc">手指会挡住要点的位置。长按显示放大镜，看着放大的画面对准，松手后留下一个蓝点。</p>
-        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span><div><strong>长按</strong><span>显示放大镜，松手后留下蓝点</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" opacity=".45"/></svg></span><div><strong>轻点蓝点</strong><span>在蓝点处单击；长按蓝点是右键</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M15 8l4 4-4 4"/><circle cx="5" cy="12" r="2.2" fill="currentColor"/></svg></span><div><strong>拖移蓝点</strong><span>选择文字、框选文件</span></div></li></ul>
+        <h2>在手机上选中<br>电脑里的一行字</h2>
+        <p class="chapter-desc">长按文字，放大镜会出现在手指上方。对准第一个字，拖到行尾，松手后轻点「拷贝」。</p>
+        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span><div><strong>蓝点</strong><span>长按文字，松手后用蓝点标记位置</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" opacity=".45"/></svg></span><div><strong>轻点蓝点</strong><span>单击标记的位置，长按蓝点可右键单击</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M15 8l4 4-4 4"/><circle cx="5" cy="12" r="2.2" fill="currentColor"/></svg></span><div><strong>拖移蓝点</strong><span>选择文字、框选文件</span></div></li></ul>
         
       </div>
       <div class="panel tint-sky">
-        <div class="phone"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>演示录屏即将上线</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-select.webp" alt="在手机上选中 电脑里的一行字" loading="lazy" width="1260" height="2736"><img class="demo motion" src="assets/screens/zh-handles.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="暂停" data-pause="暂停" data-play="播放"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -109,14 +108,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">输入</p>
-        <h2>写好一整段，<br>一次发到电脑</h2>
-        <p class="chapter-desc">用手机上习惯的输入法写，写完整段粘贴到电脑。轻点电脑上的输入框，键盘自动弹出，画面跟随文字光标。</p>
-        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></span><div><strong>按键条</strong><span>esc、tab、⌃⌘⌥⇧，修饰键轻点两下锁定</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"/></svg></span><div><strong>常用快捷键</strong><span>修饰键亮起时，显示这个组合的快捷键</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span><div><strong>方向键圆点</strong><span>向一边拖移按一次，按住不放连续按</span></div></li></ul>
+        <h2>在手机上按 ⌘V</h2>
+        <p class="chapter-desc">轻点按键条上的 ⌘，上方就会列出「粘贴」等常用快捷键。写长段文字时，可以先在手机输入框里改好，再发到电脑。</p>
+        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></span><div><strong>按键条</strong><span>手指靠近时，挡住桌面的按键条会收起。轻点左侧键盘图标可展开</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"/></svg></span><div><strong>常用快捷键</strong><span>修饰键亮起时，显示这个组合的快捷键</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span><div><strong>方向键圆点</strong><span>向一边拖移按一次，按住不放连续按</span></div></li></ul>
         
       </div>
       <div class="panel tint-sand">
-        <div class="phone"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>演示录屏即将上线</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-keys.webp" alt="在手机上按 ⌘V" loading="lazy" width="1260" height="2736"><img class="demo motion" src="assets/screens/zh-bar.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="暂停" data-pause="暂停" data-play="播放"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -124,14 +123,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">终端</p>
-        <h2>终端会话留在电脑上，<br>手机上随时接着用</h2>
-        <p class="chapter-desc">终端里的 AI 编程助手在等待确认时，在手机上直接回复。不打开画面，更省流量。</p>
+        <h2>只看终端，<br>不用传整个桌面</h2>
+        <p class="chapter-desc">在 iPhone 上启动编译，稍后换到 iPad，接回同一个会话查看结果。</p>
         <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="15" rx="2"/><path d="M2.5 9.5h19M9 5v4.5"/></svg></span><div><strong>多个标签</strong><span>同时开几个会话，iPhone、iPad 共用</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"/></svg></span><div><strong>常用组合键</strong><span>轻点修饰键显示 ⌃C 这类组合，不用打开键盘</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9.5" r="1.8"/><path d="m21 15.5-5-5L6 20"/></svg></span><div><strong>插入照片和文件</strong><span>传到电脑后，路径直接插入命令行</span></div></li></ul>
         
       </div>
       <div class="panel tint-sage">
-        <div class="phone"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>演示录屏即将上线</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-term.webp" alt="只看终端， 不用传整个桌面" loading="lazy" width="1260" height="2736"><img class="demo motion" src="assets/screens/zh-shell.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="暂停" data-pause="暂停" data-play="播放"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -139,14 +138,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">电脑的界面</p>
-        <h2>菜单、窗口、显示器，<br>都换成手机的方式</h2>
-        <p class="chapter-desc">小屏幕上点不准的地方，都换成手机上顺手的操作。</p>
+        <h2>轻点悬浮球，<br>打开控制中心</h2>
+        <p class="chapter-desc">切换窗口、调画质、打开按键条，都可以在这里完成。轻点「编辑」，把常用的操作放在手边。</p>
         <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3 8h18M7 12h7M7 15.5h5"/></svg></span><div><strong>菜单栏</strong><span>当前 App 的菜单换成手机的原生菜单，快捷键、勾选状态都在</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></span><div><strong>聚焦窗口</strong><span>只看一个窗口，按手机屏幕的比例铺满</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="13" height="9" rx="1.5"/><path d="M6 17h5M8.5 13v4"/><path d="M17.5 7.5H21a1 1 0 0 1 1 1V15a1 1 0 0 1-1 1h-3.5"/></svg></span><div><strong>多显示器、多桌面</strong><span>左右滑动切换显示器，在「窗口」里切换桌面和全屏的 App</span></div></li></ul>
         
       </div>
       <div class="panel tint-sky">
-        <div class="phone"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>演示录屏即将上线</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-cc.webp" alt="轻点悬浮球， 打开控制中心" loading="lazy" width="1260" height="2736"><img class="demo motion" src="assets/screens/zh-base.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="暂停" data-pause="暂停" data-play="播放"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -154,22 +153,22 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">连接</p>
-        <h2>在家、在外面，<br>都能连上</h2>
-        <p class="chapter-desc">同一个局域网里直接连接。不在同一个局域网时，经你自己部署的中继服务连接：能直连时画面不经过服务器，无法直连时由服务器转发。中继服务在一台电脑上添加，所有设备共用。</p>
-        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.3a10 10 0 0 1 14 0M8.5 15.8a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg></span><div><strong>局域网</strong><span>不经过服务器，画质和帧率最高</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.8"/><rect x="3" y="13.5" width="18" height="7" rx="1.8"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></span><div><strong>中继服务</strong><span>一行命令部署在自己的服务器上，也可以让家里常开的电脑当中继</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><strong>自动切换</strong><span>网络变化时自动重新选择，画面顶部显示当前的连接方式</span></div></li></ul>
+        <h2>离开家里的 Wi-Fi 以后</h2>
+        <p class="chapter-desc">出门前，在一台电脑上添加中继，其他设备会共用这项设置。切到蜂窝网络后，PouchDesk 会重新选择连接方式。</p>
+        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.3a10 10 0 0 1 14 0M8.5 15.8a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg></span><div><strong>局域网</strong><span>手机和电脑在同一个局域网时直接连接</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.8"/><rect x="3" y="13.5" width="18" height="7" rx="1.8"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></span><div><strong>中继</strong><span>能直连时，画面直接传到手机。无法直连时，由自己的中继转发</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><strong>连接状态</strong><span>在远程画面里查看当前连接方式和延迟</span></div></li></ul>
         <a class="chapter-link" href="relay/">部署中继服务<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="panel tint-sage">
-        <div class="phone"><div class="screen"><img class="wall" src="assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>演示录屏即将上线</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="assets/screens/zh-connect.webp" alt="离开家里的 Wi-Fi 以后" loading="lazy" width="1260" height="2736"><img class="demo motion" src="assets/screens/zh-base.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="暂停" data-pause="暂停" data-play="播放"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
 
   <section class="more">
     <div class="wrap">
-      <header class="section-head"><p class="eyebrow">还有这些</p><h2>日常用得到的，都在这里</h2></header>
-      <ul class="more-grid"><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="13" height="9" rx="1.5"/><path d="M5 16h7M8.5 12.5V16"/><rect x="15.5" y="9" width="6.5" height="11.5" rx="1.5"/></svg></span><h3>多台电脑</h3><p>首页列出「我的设备」里的电脑，显示画面缩略图、电量和延迟。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4" rx="1"/><path d="M16 4.5h2a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2h2"/></svg></span><h3>剪贴板同步</h3><p>电脑上拷贝的文字和图片，在手机上直接粘贴，反过来也一样。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg></span><h3>文件互传</h3><p>照片、视频、文件夹发到电脑；电脑上的文件取回手机。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M18 10v4"/></svg></span><h3>横屏和触控板</h3><p>横过来画面更大；切换成触控板模式，整个屏幕当触控板。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><h3>电脑的声音</h3><p>视频、提示音在手机上播放，电脑可以同时静音。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="12" width="7.5" height="5.5" rx="1"/></svg></span><h3>画中画</h3><p>切到别的 App 时，电脑画面缩成小窗继续显示。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.7-1.5"/></svg></span><h3>面容 ID 解锁</h3><p>电脑锁定时用面容 ID 解锁，登录密码只存在手机的钥匙串里。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5v9M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></span><h3>锁屏、睡眠、重启</h3><p>离开时在手机上锁定电脑，也可以设置远程结束后自动锁定。</p></li></ul>
+      <header class="section-head"><p class="eyebrow">更多功能</p><h2>从电脑取文件，&lt;br&gt;把照片传回去</h2></header>
+      <ul class="more-grid"><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="13" height="9" rx="1.5"/><path d="M5 16h7M8.5 12.5V16"/><rect x="15.5" y="9" width="6.5" height="11.5" rx="1.5"/></svg></span><h3>多台电脑</h3><p>首页列出「我的设备」里的电脑，显示画面缩略图、电量和延迟。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4" rx="1"/><path d="M16 4.5h2a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2h2"/></svg></span><h3>剪贴板同步</h3><p>电脑上拷贝的文字和图片，在手机上直接粘贴，反过来也一样。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg></span><h3>文件管理</h3><p>在手机上浏览电脑里的文件，也可以把文件从一台电脑直接拷贝到另一台。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M18 10v4"/></svg></span><h3>横屏和触控板</h3><p>横过来画面更大；切换成触控板模式，整个屏幕当触控板。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><h3>电脑的声音</h3><p>视频、提示音在手机上播放，电脑可以同时静音。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="12" width="7.5" height="5.5" rx="1"/></svg></span><h3>画中画</h3><p>切到别的 App 时，电脑画面缩成小窗继续显示。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.7-1.5"/></svg></span><h3>面容 ID 解锁</h3><p>电脑锁定时用面容 ID 解锁，登录密码只存在手机的钥匙串里。</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5v9M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></span><h3>锁屏、睡眠、重启</h3><p>离开时在手机上锁定电脑，也可以设置远程结束后自动锁定。</p></li></ul>
     </div>
   </section>
 
@@ -178,8 +177,8 @@
       <div class="security-card">
         <div class="security-text">
           <p class="eyebrow">安全</p>
-          <h2>只有你自己的设备<br>能连接</h2>
-          <p>PouchDesk 没有账号，也没有自己的服务器。不在同一个局域网时，经你自己部署的中继服务连接。</p>
+          <h2>每台电脑单独设置<br>是否允许控制</h2>
+          <p>设备名单保存在你自己的设备上。PouchDesk 无需注册账号。</p>
         </div>
         <ul class="checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>没有设备号和访问密码，陌生人无法用号码连接你的电脑</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>新设备加入时，需要在已加入的设备上确认</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>设备从「我的设备」移除后，所有设备都不再信任它</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>连接全程加密，经中继服务转发时服务器也无法读取内容</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>电脑上能看到正在连接的设备，随时断开</span></li></ul>
       </div>
@@ -188,8 +187,8 @@
 
   <section class="start" id="download">
     <div class="wrap">
-      <header class="section-head"><p class="eyebrow">开始使用</p><h2>三步加入「我的设备」</h2></header>
-      <ol class="steps"><li><span class="step-num">1</span><h3>在电脑上安装 PouchDesk</h3><p>按引导开启屏幕录制和辅助功能权限，这台电脑成为「我的设备」里的第一台。</p></li><li><span class="step-num">2</span><h3>把手机加入「我的设备」</h3><p>在电脑上确认手机的加入请求。</p></li><li><span class="step-num">3</span><h3>加入更多设备</h3><p>iPad、其他电脑加入时，在任意一台已加入的设备上确认。</p></li></ol>
+      <header class="section-head"><p class="eyebrow">开始使用</p><h2>第一次用手机连接电脑</h2></header>
+      <ol class="steps"><li><span class="step-num">1</span><h3>安装电脑版</h3><p>在 Mac 上按提示开启屏幕录制和辅助功能权限。在 Windows 上运行安装程序。</p></li><li><span class="step-num">2</span><h3>安装手机版</h3><p>在 iPhone 或 iPad 上打开本页的 TestFlight 邀请链接，按提示安装 PouchDesk。</p></li><li><span class="step-num">3</span><h3>添加设备</h3><p>在电脑上确认加入请求。回到手机首页，轻点这台电脑开始控制。</p></li></ol>
       <div class="start-cta">
         <div class="start-actions"><a class="btn dl-mobile" href="https://testflight.apple.com/join/TSpAkfD1">下载 iPhone / iPad 版 · TestFlight</a>
         <div class="dl">
@@ -211,7 +210,7 @@
     <div class="wrap faq-wrap">
       <h2>常见问题</h2>
       <div class="faq-list">
-        <details name="faq"><summary>需要什么设备？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>电脑：Apple 芯片的 Mac，macOS 14 及以上；或 Windows 10、11 的电脑（x64、ARM64）。手机：iPhone 或 iPad，iOS 18 及以上。</p></details>
+        <details name="faq"><summary>需要什么设备？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>支持搭载 Apple 芯片的 Mac（macOS 14 及以上）和 Windows 10、11 电脑（x64、ARM64）。iPhone 或 iPad 需要 iOS 18 或 iPadOS 18 及以上版本。</p></details>
         <details name="faq"><summary>别人能连上我的电脑吗？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>不能。只有「我的设备」里的设备能连接，新设备加入时，需要在已加入的设备上确认。PouchDesk 没有设备号和访问密码，陌生人无法用号码连接你的电脑。</p></details>
         <details name="faq"><summary>手机丢了怎么办？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>在任意一台已加入的设备上，把它从「我的设备」移除。</p></details>
         <details name="faq"><summary>在外面能用吗？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>能。中继服务部署在自己的云服务器上，一行命令安装。中继服务在一台电脑上添加，所有设备共用。一直开着、能从外面访问的电脑也可以当中继。</p></details>
@@ -226,8 +225,8 @@
     <div class="wrap">
       <img src="assets/icon-256.png" alt="" width="64" height="64" loading="lazy">
       <h2>喜欢 PouchDesk？</h2>
-      <p>PouchDesk 由独立开发者开发和维护。你的支持是持续更新的最大动力。</p>
-      <a class="btn btn-ghost" href="https://www.lifedever.com">赞助支持</a>
+      <p>我独立开发和维护 PouchDesk。感谢你支持这个项目。</p>
+      <a class="btn btn-ghost" href="https://www.lifedever.com">赞助</a>
     </div>
   </section>
 </main>

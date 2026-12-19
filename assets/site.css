@@ -81,7 +81,16 @@ ul, ol { list-style: none; }
 .no-popover .lang-menu.is-open { display: block; }
 .nav-gh { display: inline-flex; }
 @media (max-width: 860px) { .nav-links { display: none; } }
-@media (max-width: 420px) { .nav-gh { display: none; } }
+@media (max-width: 420px) {
+  .nav-gh { display: none; }
+  .nav-inner, .nav-right { gap: 12px; }
+  .nav-lang { white-space: nowrap; }
+}
+@media (max-width: 380px) {
+  .nav-lang > span { display: none; }
+  .nav-inner .btn-sm { padding-inline: 10px; }
+  .nav-inner .logo { font-size: 16px; gap: 6px; }
+}
 
 /* 首屏 */
 .hero { padding: 88px 0 48px; }
@@ -144,63 +153,53 @@ ul, ol { list-style: none; }
 .wechat-tip { margin-top: 10px; color: var(--accent); font-size: 14px; }
 .wechat-tip[hidden] { display: none; }
 
-/* 首屏舞台：大圆角底板，笔记本在后，手机叠在右下前面 */
-.stage { position: relative; margin-top: 64px; aspect-ratio: 2 / 1; border-radius: 32px; background: var(--sky); container-type: inline-size; overflow: hidden; }
-.stage .laptop { --lw: 60cqi; position: absolute; left: 50%; bottom: 6cqi; transform: translateX(-57%); }
-.stage .phone { --pw: 15.5cqi; position: absolute; right: 13cqi; bottom: 4.2cqi; }
+/* 首屏并排展示真实 App 界面，控制中心居中。 */
+.stage { display: flex; justify-content: center; align-items: center; gap: 5%; margin-top: 48px;
+  aspect-ratio: 1.8; border-radius: 32px; background: var(--sky); container-type: inline-size; overflow: hidden; }
+.stage .phone { --pw: min(22vw, 255px); }
+.stage .phone:nth-child(2) { --pw: min(24vw, 278px); }
+@supports (width: 1cqi) {
+  .stage .phone { --pw: 22cqi; }
+  .stage .phone:nth-child(2) { --pw: 24cqi; }
+}
 .facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 48px; }
 .facts li { display: grid; justify-items: center; gap: 2px; padding: 4px 16px; text-align: center; }
 .facts li + li { border-left: 1px solid var(--line); }
 .facts strong { color: var(--ink); font-size: 17px; font-weight: 650; }
 .facts span { color: var(--muted); font-size: 14px; }
 @media (max-width: 720px) {
-  .stage { aspect-ratio: 4 / 3; }
-  .stage .laptop { --lw: 78cqi; bottom: 10cqi; transform: translateX(-60%); }
-  .stage .phone { --pw: 22cqi; right: 6cqi; bottom: 5cqi; }
+  .stage { aspect-ratio: 1.12; gap: 2%; border-radius: 22px; }
+  .stage .phone { --pw: calc((100vw - 48px) * .28); }
+  .stage .phone:nth-child(2) { --pw: calc((100vw - 48px) * .32); }
   .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 20px; }
   .facts li:nth-child(3) { border-left: 0; }
 }
 
 /* 不支持容器单位的浏览器（老的微信内置浏览器）：按视口宽度算，舞台宽 = 内容宽 */
 @supports not (width: 1cqi) {
-  .stage { --sw: min(1160px, 100vw - 48px); }
-  .stage .laptop { --lw: calc(var(--sw) * .6); bottom: calc(var(--sw) * .06); }
-  .stage .phone { --pw: calc(var(--sw) * .155); right: calc(var(--sw) * .13); bottom: calc(var(--sw) * .042); }
   .panel .phone { --pw: min(250px, 19vw); }
   .panel .laptop { --lw: min(404px, 32vw); }
   @media (max-width: 900px) {
     .panel .phone { --pw: min(218px, calc((100vw - 48px) * .42)); }
     .panel .laptop { --lw: min(395px, calc((100vw - 48px) * .76)); }
   }
-  @media (max-width: 720px) {
-    .stage .laptop { --lw: calc(var(--sw) * .78); bottom: calc(var(--sw) * .1); }
-    .stage .phone { --pw: calc(var(--sw) * .22); right: calc(var(--sw) * .06); bottom: calc(var(--sw) * .05); }
-  }
+
 }
 
 /* 设备 */
 .phone { --pw: 260px; position: relative; width: var(--pw); padding: calc(var(--pw) * .034); border-radius: calc(var(--pw) * .16); background: var(--device);
   box-shadow: 0 0 0 1.5px #3a3a3e, var(--shadow-lg); }
-.phone .screen { position: relative; aspect-ratio: 1320 / 2868; border-radius: calc(var(--pw) * .125); overflow: hidden; background: #dde6f3; }
-.phone .screen::after { content: ""; position: absolute; z-index: 2; top: calc(var(--pw) * .026); left: 50%; transform: translateX(-50%);
-  width: calc(var(--pw) * .29); height: calc(var(--pw) * .085); border-radius: 99px; background: #000; }
-.laptop { --lw: 600px; width: var(--lw); }
-.lid { padding: calc(var(--lw) * .02) calc(var(--lw) * .02) calc(var(--lw) * .032); border-radius: calc(var(--lw) * .028) calc(var(--lw) * .028) calc(var(--lw) * .01) calc(var(--lw) * .01);
-  background: var(--device); box-shadow: 0 0 0 1.5px #3a3a3e; }
-.lid .screen { position: relative; aspect-ratio: 16 / 10; border-radius: 4px; overflow: hidden; background: #dde6f3; }
-.base { position: relative; width: 116%; margin-left: -8%; height: calc(var(--lw) * .022); border-radius: 2px 2px calc(var(--lw) * .02) calc(var(--lw) * .02);
-  background: #cdd0d6; box-shadow: inset 0 -2px 0 #b5b9c0, 0 24px 40px -16px rgb(16 24 40 / .4); }
-.base::before { content: ""; position: absolute; left: 50%; top: 0; width: 15%; height: 45%; transform: translateX(-50%); border-radius: 0 0 8px 8px; background: #b5b9c0; }
-.screen > video, .screen > .wall { width: 100%; height: 100%; object-fit: cover; }
-.soon { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 6px; padding: .55em 1.1em; border-radius: 999px;
-  background: rgb(255 255 255 / .78); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--text); font-size: 13px; font-weight: 500; white-space: nowrap;
-  box-shadow: 0 1px 2px rgb(16 24 40 / .1); }
-.phone .soon { font-size: max(10px, calc(var(--pw) * .045)); }
+.phone .screen { position: relative; aspect-ratio: 1260 / 2736; border-radius: calc(var(--pw) * .125); overflow: hidden; background: #dde6f3; }
+.demo { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+.motion { opacity: 0; animation: show-second 7s ease-in-out infinite paused; }
+.in-view.playing .motion { animation-play-state: running; }
+@keyframes show-second { 0%, 46%, 100% { opacity: 0; } 51%, 95% { opacity: 1; } }
 
-/* 录屏的暂停按钮（舞台、底板右下角） */
+/* 截图切换的暂停按钮（舞台、底板右下角） */
 .stage, .panel { position: relative; }
 .vtoggle { position: absolute; right: 18px; bottom: 18px; z-index: 3; display: grid; place-items: center; width: 36px; height: 36px; border: 0; border-radius: 50%;
   background: rgb(255 255 255 / .8); color: var(--ink); box-shadow: 0 1px 3px rgb(16 24 40 / .15); cursor: pointer; }
+@media (max-width: 720px) { .stage .vtoggle { bottom: 4px; right: 5px; } }
 .vtoggle svg { grid-area: 1 / 1; }
 .vtoggle svg:last-child, .vtoggle[data-paused] svg:first-child { display: none; }
 .vtoggle[data-paused] svg:last-child { display: block; }

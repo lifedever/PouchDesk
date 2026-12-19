@@ -5,24 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
-<title>PouchDesk — All your own devices, managed in one place</title>
-<meta name="description" content="Manage your own computers, phones and iPads in one place. View and control your computers from any of your devices. No account, and nothing goes through PouchDesk servers.">
+<title>PouchDesk — Control your computers from your phone</title>
+<meta name="description" content="Control your Mac or Windows PC from an iPhone or iPad. Focus on one window, select text with a magnifier or open a terminal.">
 <link rel="canonical" href="https://www.lifedever.com/PouchDesk/en/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.lifedever.com/PouchDesk/">
 <link rel="alternate" hreflang="en" href="https://www.lifedever.com/PouchDesk/en/">
 <link rel="alternate" hreflang="x-default" href="https://www.lifedever.com/PouchDesk/">
-<meta property="og:title" content="PouchDesk — All your own devices, managed in one place">
-<meta property="og:description" content="Manage your own computers, phones and iPads in one place. View and control your computers from any of your devices. No account, and nothing goes through PouchDesk servers.">
+<meta property="og:title" content="PouchDesk — Control your computers from your phone">
+<meta property="og:description" content="Control your Mac or Windows PC from an iPhone or iPad. Focus on one window, select text with a magnifier or open a terminal.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.lifedever.com/PouchDesk/en/">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="stylesheet" href="../assets/site.css?v=0bbe6aff07">
+<link rel="stylesheet" href="../assets/site.css?v=46b3ad0fae">
 <script>
   // 不支持 popover 的浏览器（旧版微信内置浏览器等）：语言下拉由 site.js 自己开关，先标出来，样式里一开始就收着
   if (!HTMLElement.prototype.hasOwnProperty('popover')) document.documentElement.classList.add('no-popover');
 </script>
 
-<script src="../assets/site.js?v=0bbe6aff07" defer></script>
+<script src="../assets/site.js?v=46b3ad0fae" defer></script>
 </head>
 <body>
 
@@ -50,9 +50,9 @@
 <main id="top">
   <section class="hero">
     <div class="wrap hero-text">
-      <span class="badge"><span class="badge-dot"></span>Mac + Windows + iPhone</span>
-      <h1>All your own devices,<br>managed in one place</h1>
-      <p class="hero-desc">Add your phone, iPad and computers to My Devices, then view and control your computers from any of them. On the same local network they connect directly; on other networks, through a relay service you deploy yourself.</p>
+      <span class="badge"><span class="badge-dot"></span>Mac · Windows · iPhone · iPad</span>
+      <h1>Your computers,<br>on your phone</h1>
+      <p class="hero-desc">Pick a computer in My Devices. See the whole desktop or let one window fill your phone.</p>
       <div class="hero-actions">
         <a class="btn dl-mobile" href="https://testflight.apple.com/join/TSpAkfD1">iPhone &amp; iPad via TestFlight</a>
         <div class="dl">
@@ -67,19 +67,18 @@
     </div>
     <div class="wrap">
       <div class="stage">
-        <div class="laptop"><div class="lid"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>Screen recording coming soon</span></div></div><div class="base"></div></div>
-        <div class="phone"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-home.webp" alt="My Devices" loading="eager" width="1260" height="2736"></div></div><div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-cc.webp" alt="Control Center" loading="eager" width="1260" height="2736"><img class="demo motion" src="../assets/screens/en-base.webp" alt="" loading="eager" width="1260" height="2736"></div></div><div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-term.webp" alt="Terminal" loading="eager" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="Pause" data-pause="Pause" data-play="Play"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
     <div class="wrap">
-      <ul class="facts"><li><strong>My Devices</strong><span>No pairing one by one</span></li><li><strong>Local network</strong><span>No server in between at home</span></li><li><strong>Your own relay</strong><span>Connect from other networks</span></li><li><strong>No account</strong><span>Nothing goes through PouchDesk servers</span></li></ul>
+      <ul class="facts"><li><strong>My Devices</strong><span>Approve each device once</span></li><li><strong>Local network</strong><span>Video goes straight to your phone</span></li><li><strong>Your own relay</strong><span>Connect from other networks</span></li><li><strong>No account</strong><span>Your devices store the list</span></li></ul>
     </div>
   </section>
 
   <section class="devices" id="features">
     <div class="wrap">
-      <header class="section-head"><p class="eyebrow">My Devices</p><h2>Computers, phones, iPads,<br>in one list</h2><p class="section-desc">Every device shows the same My Devices list: which ones are online, how they connect, and which one is in control. There’s no account. The list is stored only on your devices.</p></header>
+      <header class="section-head"><p class="eyebrow">My Devices</p><h2>Add each device once</h2><p class="section-desc">If you have two computers, approve your new phone on one of them. The other computer will recognize it too.</p></header>
       <ul class="devices-grid"><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="10" height="18" rx="2"/><path d="M8 17.5h.01M19 9v6M16 12h6"/></svg></span><h3>Join</h3><p>A new device needs to be confirmed on a device that’s already joined.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="10" height="18" rx="2"/><path d="M8 17.5h.01M16 12h6"/></svg></span><h3>Remove</h3><p>Once a device is removed from My Devices, none of your devices accept it. If your phone is lost, remove it from any device.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.8"/><rect x="3" y="13.5" width="18" height="7" rx="1.8"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></span><h3>Relay</h3><p>Add a relay service on one computer and all your devices share it.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><circle cx="16.5" cy="12" r="2.6" fill="currentColor"/></svg></span><h3>Allow control</h3><p>Each computer has its own setting for whether other devices can control it.</p></li></ul>
     </div>
   </section>
@@ -87,14 +86,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">Precision</p>
-        <h2>Magnify, aim,<br>then let go</h2>
-        <p class="chapter-desc">Your finger covers what you’re pointing at. Long-press for a magnifier, aim in the enlarged view, and lift to leave a blue dot.</p>
-        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span><div><strong>Long-press</strong><span>Shows the magnifier; lifting leaves a blue dot</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" opacity=".45"/></svg></span><div><strong>Tap the dot</strong><span>Clicks there; long-press the dot to right-click</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M15 8l4 4-4 4"/><circle cx="5" cy="12" r="2.2" fill="currentColor"/></svg></span><div><strong>Drag the dot</strong><span>Selects text or a group of files</span></div></li></ul>
+        <h2>Select a line of text<br>with your finger</h2>
+        <p class="chapter-desc">Touch and hold the first word. A magnifier appears above your finger. Drag to the end of the line, lift your finger and tap Copy.</p>
+        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></span><div><strong>Blue dot</strong><span>Hold still on text, then lift your finger to mark the spot</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="8" opacity=".45"/></svg></span><div><strong>Tap the dot</strong><span>Click at the marked spot or hold for a right-click</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M15 8l4 4-4 4"/><circle cx="5" cy="12" r="2.2" fill="currentColor"/></svg></span><div><strong>Drag the dot</strong><span>Selects text or a group of files</span></div></li></ul>
         
       </div>
       <div class="panel tint-sky">
-        <div class="phone"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>Screen recording coming soon</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-select.webp" alt="Select a line of text with your finger" loading="lazy" width="1260" height="2736"><img class="demo motion" src="../assets/screens/en-handles.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="Pause" data-pause="Pause" data-play="Play"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -102,14 +101,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">Typing</p>
-        <h2>Write it all,<br>send it once</h2>
-        <p class="chapter-desc">Write with your phone’s keyboard and paste the whole paragraph on your computer. Tap a text field on your computer and the keyboard comes up, with the view following the cursor.</p>
-        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></span><div><strong>Key bar</strong><span>esc, tab, ⌃⌘⌥⇧ — tap a modifier twice to lock it</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"/></svg></span><div><strong>Common shortcuts</strong><span>Shown for the modifiers you turn on</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span><div><strong>Arrow pad</strong><span>Drag to press an arrow key, hold to repeat</span></div></li></ul>
+        <h2>Use ⌘V on your phone</h2>
+        <p class="chapter-desc">Tap ⌘ on the key bar to bring up shortcuts like Paste. For longer messages, draft and edit in the text box before sending.</p>
+        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M13.5 10h.01M17 10h.01M7.5 14h9"/></svg></span><div><strong>Key bar</strong><span>When the bar covers the desktop, it folds away as your finger approaches. Tap the keyboard icon to bring it back</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"/></svg></span><div><strong>Common shortcuts</strong><span>Shown for the modifiers you turn on</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></span><div><strong>Arrow pad</strong><span>Drag to press an arrow key, hold to repeat</span></div></li></ul>
         
       </div>
       <div class="panel tint-sand">
-        <div class="phone"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>Screen recording coming soon</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-keys.webp" alt="Use ⌘V on your phone" loading="lazy" width="1260" height="2736"><img class="demo motion" src="../assets/screens/en-bar.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="Pause" data-pause="Pause" data-play="Play"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -117,14 +116,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">Terminal</p>
-        <h2>Sessions stay on your computer,<br>ready on your phone</h2>
-        <p class="chapter-desc">When an AI coding assistant in the terminal is waiting for confirmation, reply right from your phone. No screen needed, so it uses less data.</p>
+        <h2>Open a terminal<br>without streaming video</h2>
+        <p class="chapter-desc">Start a build on your iPhone. Pick up the same session on your iPad to check the results.</p>
         <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="15" rx="2"/><path d="M2.5 9.5h19M9 5v4.5"/></svg></span><div><strong>Multiple tabs</strong><span>Several sessions at once, shared by iPhone and iPad</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3z"/></svg></span><div><strong>Common key combos</strong><span>Tap a modifier to show combos like ⌃C, no keyboard needed</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="9.5" r="1.8"/><path d="m21 15.5-5-5L6 20"/></svg></span><div><strong>Insert photos and files</strong><span>Sent to your computer, with the path inserted at the prompt</span></div></li></ul>
         
       </div>
       <div class="panel tint-sage">
-        <div class="phone"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>Screen recording coming soon</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-term.webp" alt="Open a terminal without streaming video" loading="lazy" width="1260" height="2736"><img class="demo motion" src="../assets/screens/en-shell.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="Pause" data-pause="Pause" data-play="Play"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -132,14 +131,14 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">Your desktop</p>
-        <h2>Menus, windows and displays,<br>made for your phone</h2>
-        <p class="chapter-desc">The parts that are hard to hit on a small screen become phone-friendly controls.</p>
+        <h2>Tap the floating button<br>for Control Center</h2>
+        <p class="chapter-desc">Switch windows, change video quality or show the key bar. Tap Edit to rearrange your controls.</p>
         <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="17" rx="2"/><path d="M3 8h18M7 12h7M7 15.5h5"/></svg></span><div><strong>Menu bar</strong><span>The frontmost app’s menus as native phone menus, with shortcuts and checkmarks</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg></span><div><strong>Focus a window</strong><span>One window, filling your phone in its proportions</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="13" height="9" rx="1.5"/><path d="M6 17h5M8.5 13v4"/><path d="M17.5 7.5H21a1 1 0 0 1 1 1V15a1 1 0 0 1-1 1h-3.5"/></svg></span><div><strong>Displays and desktops</strong><span>Swipe between displays; switch desktops and full-screen apps from the window list</span></div></li></ul>
         
       </div>
       <div class="panel tint-sky">
-        <div class="phone"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>Screen recording coming soon</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-cc.webp" alt="Tap the floating button for Control Center" loading="lazy" width="1260" height="2736"><img class="demo motion" src="../assets/screens/en-base.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="Pause" data-pause="Pause" data-play="Play"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
@@ -147,22 +146,22 @@
     <div class="wrap chapter-grid">
       <div class="chapter-text">
         <p class="eyebrow">Connection</p>
-        <h2>At home or away,<br>always connected</h2>
-        <p class="chapter-desc">On the same local network, devices connect directly. Otherwise they connect through a relay service you run yourself: when a direct connection works, the screen doesn’t pass through the server; when it doesn’t, the server forwards it. Add the relay service on one computer and all your devices share it.</p>
-        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.3a10 10 0 0 1 14 0M8.5 15.8a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg></span><div><strong>Local network</strong><span>No server in between, at full quality and frame rate</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.8"/><rect x="3" y="13.5" width="18" height="7" rx="1.8"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></span><div><strong>Relay service</strong><span>Install it on your own server with one command, or let a computer at home that’s always on be the relay</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><strong>Automatic switching</strong><span>Picks again when your network changes and shows the current connection</span></div></li></ul>
+        <h2>Away from home</h2>
+        <p class="chapter-desc">Set up a relay on one computer before you leave. Your devices share that setting. When you switch to cellular, PouchDesk checks how to reconnect.</p>
+        <ul class="points"><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.3a10 10 0 0 1 14 0M8.5 15.8a5 5 0 0 1 7 0"/><circle cx="12" cy="19" r="1" fill="currentColor"/></svg></span><div><strong>Local network</strong><span>Connect directly when both devices share a network</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3.5" width="18" height="7" rx="1.8"/><rect x="3" y="13.5" width="18" height="7" rx="1.8"/><path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/></svg></span><div><strong>Relay</strong><span>Video travels directly when possible. Your relay forwards it when needed</span></div></li><li><span class="point-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span><div><strong>Connection status</strong><span>Check the connection type and latency during a session</span></div></li></ul>
         <a class="chapter-link" href="relay/">Set Up a Relay<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
       <div class="panel tint-sage">
-        <div class="phone"><div class="screen"><img class="wall" src="../assets/wallpaper.svg" alt="" loading="lazy"><span class="soon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg>Screen recording coming soon</span></div></div>
-        
+        <div class="phone"><div class="screen"><img class="demo" src="../assets/screens/en-connect.webp" alt="Away from home" loading="lazy" width="1260" height="2736"><img class="demo motion" src="../assets/screens/en-base.webp" alt="" loading="lazy" width="1260" height="2736"></div></div>
+        <button type="button" class="vtoggle" aria-label="Pause" data-pause="Pause" data-play="Play"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 5.5v13M15.5 5.5v13"/></svg><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" stroke="none"/></svg></button>
       </div>
     </div>
   </section>
 
   <section class="more">
     <div class="wrap">
-      <header class="section-head"><p class="eyebrow">And more</p><h2>Everything else you’ll use</h2></header>
-      <ul class="more-grid"><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="13" height="9" rx="1.5"/><path d="M5 16h7M8.5 12.5V16"/><rect x="15.5" y="9" width="6.5" height="11.5" rx="1.5"/></svg></span><h3>All your computers</h3><p>The home screen lists the computers in My Devices with a live thumbnail, battery and latency.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4" rx="1"/><path d="M16 4.5h2a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2h2"/></svg></span><h3>Clipboard sync</h3><p>Copy text or an image on your computer and paste it on your phone, and the other way around.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg></span><h3>File transfer</h3><p>Send photos, videos and folders to your computer, and bring files back to your phone.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M18 10v4"/></svg></span><h3>Landscape and trackpad</h3><p>Turn your phone for a bigger view, or use the whole screen as a trackpad.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><h3>Your computer’s sound</h3><p>Hear videos and alerts on your phone, with your computer muted if you like.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="12" width="7.5" height="5.5" rx="1"/></svg></span><h3>Picture in Picture</h3><p>Switch apps and your computer’s screen keeps going in a small window.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.7-1.5"/></svg></span><h3>Unlock with Face ID</h3><p>Unlock your locked computer with Face ID. Your login password stays in your phone’s keychain.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5v9M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></span><h3>Lock, sleep, restart</h3><p>Lock your computer from your phone when you leave, or have it lock when a session ends.</p></li></ul>
+      <header class="section-head"><p class="eyebrow">More features</p><h2>Copy a file to your phone&lt;br&gt;or send a photo back</h2></header>
+      <ul class="more-grid"><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3.5" width="13" height="9" rx="1.5"/><path d="M5 16h7M8.5 12.5V16"/><rect x="15.5" y="9" width="6.5" height="11.5" rx="1.5"/></svg></span><h3>All your computers</h3><p>The home screen lists the computers in My Devices with a live thumbnail, battery and latency.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="2.5" width="8" height="4" rx="1"/><path d="M16 4.5h2a2 2 0 0 1 2 2V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6.5a2 2 0 0 1 2-2h2"/></svg></span><h3>Clipboard sync</h3><p>Copy text or an image on your computer and paste it on your phone, and the other way around.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4v16M7 20l-3-3M7 20l3-3M17 20V4M17 4l-3 3M17 4l3 3"/></svg></span><h3>Files</h3><p>Browse files on your phone and copy them directly between computers.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M18 10v4"/></svg></span><h3>Landscape and trackpad</h3><p>Turn your phone for a bigger view, or use the whole screen as a trackpad.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></span><h3>Your computer’s sound</h3><p>Hear videos and alerts on your phone, with your computer muted if you like.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><rect x="12" y="12" width="7.5" height="5.5" rx="1"/></svg></span><h3>Picture in Picture</h3><p>Switch apps and your computer’s screen keeps going in a small window.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.7-1.5"/></svg></span><h3>Unlock with Face ID</h3><p>Unlock your locked computer with Face ID. Your login password stays in your phone’s keychain.</p></li><li><span class="more-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5v9M18.4 6.6a9 9 0 1 1-12.8 0"/></svg></span><h3>Lock, sleep, restart</h3><p>Lock your computer from your phone when you leave, or have it lock when a session ends.</p></li></ul>
     </div>
   </section>
 
@@ -171,8 +170,8 @@
       <div class="security-card">
         <div class="security-text">
           <p class="eyebrow">Security</p>
-          <h2>Only your own devices<br>can connect</h2>
-          <p>PouchDesk has no accounts and runs no servers of its own. When your devices aren’t on the same local network, they connect through a relay service you run yourself.</p>
+          <h2>Choose which computers<br>allow remote control</h2>
+          <p>Your devices keep their own list. There’s no PouchDesk account to create.</p>
         </div>
         <ul class="checks"><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>No device IDs or access passwords, so strangers can’t connect to your computer with a code</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>A new device needs to be confirmed on a device that’s already joined</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Once a device is removed from My Devices, none of your devices accept it</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Connections are encrypted end to end; a relaying server can’t read the content</span></li><li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>See connected devices on your computer and disconnect them at any time</span></li></ul>
       </div>
@@ -181,8 +180,8 @@
 
   <section class="start" id="download">
     <div class="wrap">
-      <header class="section-head"><p class="eyebrow">Get started</p><h2>Join My Devices in three steps</h2></header>
-      <ol class="steps"><li><span class="step-num">1</span><h3>Install PouchDesk on your computer</h3><p>Follow the guide to turn on Screen Recording and Accessibility. This computer becomes the first in My Devices.</p></li><li><span class="step-num">2</span><h3>Add your phone to My Devices</h3><p>Confirm your phone’s join request on your computer.</p></li><li><span class="step-num">3</span><h3>Add more devices</h3><p>When an iPad or another computer joins, confirm it on any device that’s already joined.</p></li></ol>
+      <header class="section-head"><p class="eyebrow">Get started</p><h2>Connect your phone for the first time</h2></header>
+      <ol class="steps"><li><span class="step-num">1</span><h3>Install the desktop app</h3><p>On Mac, allow Screen Recording and Accessibility when prompted. On Windows, run the installer.</p></li><li><span class="step-num">2</span><h3>Install the mobile app</h3><p>Open the TestFlight invitation on your iPhone or iPad and follow the steps to install PouchDesk.</p></li><li><span class="step-num">3</span><h3>Add your device</h3><p>Approve the request on your computer. Tap the computer on your phone’s home screen to start.</p></li></ol>
       <div class="start-cta">
         <div class="start-actions"><a class="btn dl-mobile" href="https://testflight.apple.com/join/TSpAkfD1">iPhone &amp; iPad via TestFlight</a>
         <div class="dl">
@@ -219,7 +218,7 @@
     <div class="wrap">
       <img src="../assets/icon-256.png" alt="" width="64" height="64" loading="lazy">
       <h2>Enjoying PouchDesk?</h2>
-      <p>PouchDesk is built and maintained by an independent developer. Your support keeps the updates coming.</p>
+      <p>I build and maintain PouchDesk independently. Thanks for supporting the project.</p>
       <a class="btn btn-ghost" href="https://www.lifedever.com">Support</a>
     </div>
   </section>
