@@ -103,6 +103,18 @@ ul, ol { list-style: none; }
 .start-actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
 /* 下载：一个分体按钮（template.mjs downloadButtons），左边下载这台电脑系统的版本，右边箭头展开全部版本。两半拼成一个按钮：
    阴影放在外面这一层，两半各自只变底色、不上浮（只浮一半像断开了）。下拉的样子和语言下拉一样 */
+.dl-mobile { background: var(--ink); color: #fff; }
+.dl-mobile:hover { background: #2d3038; transform: translateY(-1px); }
+@media (max-width: 760px) {
+  .hero { padding-top: 40px; }
+  .hero-actions { margin-top: 24px; }
+  .hero-actions, .start-actions { flex-direction: column; align-items: center; }
+  .dl-mobile, .dl { width: min(100%, 310px); }
+  .dl-mobile, .dl-main { padding-inline: 8px; font-size: 15px; }
+  .dl-main { flex: 1; }
+  .req { flex-direction: column; }
+  .req i { display: none; }
+}
 .dl { position: relative; display: inline-flex; border-radius: 12px; box-shadow: 0 1px 2px rgb(16 24 40 / .1), 0 8px 20px -10px rgb(16 24 40 / .45); }
 .dl .btn-primary { box-shadow: none; }
 .dl .btn-primary:hover { transform: none; }
