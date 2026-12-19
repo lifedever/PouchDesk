@@ -241,6 +241,8 @@ ul, ol { list-style: none; }
 
 /* 我的设备：四条规则，不做卡片（和「还有这些」区分开），每条上面一条细线 */
 .devices { padding: clamp(88px, 10vw, 128px) 0; background: var(--bg-soft); }
+.devices-preview { display: block; max-width: 800px; margin: 0 auto clamp(32px, 5vw, 64px); }
+.devices-preview img { width: 100%; height: auto; border-radius: clamp(12px, 2vw, 24px); }
 .devices-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 32px; }
 .devices-grid li { padding-top: 28px; border-top: 1px solid var(--line); }
 .devices-grid h3 { margin-top: 20px; color: var(--ink); font-size: 18px; font-weight: 650; }
