@@ -1,22 +1,22 @@
 {
-  "version": "0.4.2",
-  "notes_zh": "- **优化** 「我的设备」改为「绑定移动设备」。在 iPhone 或 iPad 上扫码，用同一台移动设备绑定的其他电脑会自动显示。\n- **优化** 绑定窗口只显示二维码和扫码说明。没有其他电脑时隐藏布局切换。",
+  "version": "0.4.3",
+  "notes_zh": "- **优化** 绑定二维码新增 Tailscale 地址。更新手机或平板上的 PouchDesk 后，扫码时会同时尝试局域网、Tailscale 和已配置的中继。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.2-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.2-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.2-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.2-windows-x64-setup.exe",
-      "sha256": "5812b2fda989c7e9c831b4f3ac8366ebaef5dc630418486345feb2c995b928b1",
-      "size": 33755094
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-x64-setup.exe",
+      "sha256": "39e0cc7044d3de19e3c37e6bfd90138b67f03569d40265afefdc1d0b789aabb9",
+      "size": 33765984
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.2-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.2-windows-arm64-setup.exe",
-      "sha256": "16f2688f2194d3992e015d4521e7ab3fddddfc263dfbf21df29fe752a37ddff4",
-      "size": 29016973
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-arm64-setup.exe",
+      "sha256": "7e27650913ceb7c28732077669574f722e7dd5007911b54244bb01052a48bbfb",
+      "size": 29027052
     }
   }
 }

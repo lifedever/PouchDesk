@@ -1,15 +1,15 @@
 {
-  "version": "0.5.2",
-  "notes_zh": "- **优化** 「我的设备」改为「绑定移动设备」。在 iPhone 或 iPad 上扫码，用同一台移动设备绑定的其他电脑会自动显示。\n- **优化** 绑定窗口只显示二维码和扫码说明。没有其他电脑时隐藏布局切换。",
+  "version": "0.5.3",
+  "notes_zh": "- **优化** 绑定二维码新增 Tailscale 地址。更新手机或平板上的 PouchDesk 后，扫码时会同时尝试局域网、Tailscale 和已配置的中继。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.2-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-arm64.dmg",
-      "sha256": "81639f35dcb8539bade801600655df296d63819a700c7ffd9a5bf04525c829be",
-      "size": 51423934
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.3-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-arm64.dmg",
+      "sha256": "c27282266589407ec94593624d2a83453601aae798e3f1c59842e432c175f932",
+      "size": 51384096
     }
   }
 }
