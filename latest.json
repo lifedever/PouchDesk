@@ -1,15 +1,15 @@
 {
-  "version": "0.5.1",
-  "notes_zh": "- **优化** 调整设置分组，补充连接验证和桌面预览说明\n- **新增** 侧栏显示 Pro 标识。公测期间免费开放，跨网络连接无需购买",
+  "version": "0.5.2",
+  "notes_zh": "- **优化** 「我的设备」改为「绑定移动设备」。在 iPhone 或 iPad 上扫码，用同一台移动设备绑定的其他电脑会自动显示。\n- **优化** 绑定窗口只显示二维码和扫码说明。没有其他电脑时隐藏布局切换。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.1-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.1-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.1-arm64.dmg",
-      "sha256": "de07cfe3a923b93123aaa104ca206d09dac292cde72b3bfda2dc801a78e9f43a",
-      "size": 51459995
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.2-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-arm64.dmg",
+      "sha256": "81639f35dcb8539bade801600655df296d63819a700c7ffd9a5bf04525c829be",
+      "size": 51423934
     }
   }
 }
