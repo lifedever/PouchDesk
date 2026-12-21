@@ -1,15 +1,15 @@
 {
-  "version": "0.5.0",
-  "notes_zh": "- **新增** 远程窗口可切换自动、远程直连和远程中继，标题栏显示帧率和接收速率，点开可查看延迟\n- **新增** 电脑互控支持多屏切换、窗口适配、声音同步、剪贴板和拖放文件，传输可暂停、取消或重试\n- **优化** 双击设备卡片进入远程，单击底部按钮可直接控制、观看或传文件。锁屏时显示山景，断线后卡片保留原位\n- **优化** 精简标题栏和全屏工具栏，双击标题栏空白处可放大或还原窗口。改善文字清晰度和网络波动时的画面恢复\n- **修复** 黑屏保护异常时保留已授权的远程控制，持续提示并重试，避免反复锁屏。提示期间电脑前的人可能看到画面，建议两端一起更新\n- **修复** 检查更新失败后会自动重试，改善更新提醒和菜单栏布局",
+  "version": "0.5.1",
+  "notes_zh": "- **优化** 调整设置分组，补充连接验证和桌面预览说明\n- **新增** 侧栏显示 Pro 标识。公测期间免费开放，跨网络连接无需购买",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.0-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.1-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.0-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.0-arm64.dmg",
-      "size": 51434170,
-      "sha256": "c7f687edf7d43675e80e5180e29305279796a1062644edff7713f08a40074d1e"
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.1-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.1-arm64.dmg",
+      "sha256": "de07cfe3a923b93123aaa104ca206d09dac292cde72b3bfda2dc801a78e9f43a",
+      "size": 51459995
     }
   }
 }
