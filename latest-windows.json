@@ -1,22 +1,22 @@
 {
-  "version": "0.4.5",
-  "notes_zh": "- **新增** 安装时可选装虚拟显示器驱动。在兼容的单屏电脑上开启「自动适配」后，远程桌面分辨率随控制窗口的宽高比调整，断开后恢复原有显示设置。\n- **优化** 提高锁屏画面清晰度，减少切换显示模式时的系统提示音。\n- **修复** 远程控制时，鼠标指针可能重复显示或大小异常。\n- **修复** 直连不稳定时，画面可能停滞或切换到中继后无法恢复。",
+  "version": "0.5.0",
+  "notes_zh": "- **TestFlight 公测** 先将 iPhone 或 iPad 上的 PouchDesk 更新到 1.0（903）或更高版本，再打开 App 连接每台电脑。测试期间所有功能继续免费。\n- **新增** 支持同步 App Store 版 PouchDesk Pro 的购买记录，同一组「我的设备」共享权益。订阅进入宽限期后，电脑会提醒你通过手机同步。\n- **调整** 免费版可加入一台 iPhone 或 iPad，电脑数量不限。使用手机或平板跨网络连接电脑、管理文件、使用终端和隐私屏仍然免费。\n- **调整** 加入更多手机或平板、让电脑桌面适配移动设备屏幕、跨网络远程控制另一台电脑需要 Pro。\n- **调整** 在电脑上浏览和预览另一台电脑的文件免费。通过文件窗口下载、上传或更改文件需要 Pro。直接投送文件和使用剪贴板仍然免费。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.5-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.5-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.0-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.0-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.5-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.5-windows-x64-setup.exe",
-      "sha256": "5f62910be7164f96d97da13c5b5add7a43c674ab9692e8189fb767904a7db8fd",
-      "size": 33922399
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.0-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.0-windows-x64-setup.exe",
+      "sha256": "cf8f24d65403e0261a46f62ea4892643060563a4231ad5ab3535cc82fbb542ae",
+      "size": 34015989
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.5-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.5-windows-arm64-setup.exe",
-      "sha256": "e51d8f08ac731756ee2a13ae79fd18d0f993a6c0341c9206844cca48ece0fdde",
-      "size": 29171843
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.0-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.0-windows-arm64-setup.exe",
+      "sha256": "edc85a943b4538a9b6065ae311530b364909c492f0b3ee28b0550048935b9e1f",
+      "size": 29249335
     }
   }
 }
