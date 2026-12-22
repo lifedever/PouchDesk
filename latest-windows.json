@@ -1,22 +1,22 @@
 {
-  "version": "0.4.3",
-  "notes_zh": "- **优化** 绑定二维码新增 Tailscale 地址。更新手机或平板上的 PouchDesk 后，扫码时会同时尝试局域网、Tailscale 和已配置的中继。",
+  "version": "0.4.4",
+  "notes_zh": "- **优化** 「远程结束后锁屏」默认开启，最后一个控制设备断开后立即锁屏。移除闲置时间选项，保留原有开关设置。\n- **优化** 安装了兼容虚拟显示器驱动的电脑可在适配屏幕时使用更高分辨率。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.4-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.4-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-x64-setup.exe",
-      "sha256": "39e0cc7044d3de19e3c37e6bfd90138b67f03569d40265afefdc1d0b789aabb9",
-      "size": 33765984
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.4-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.4-windows-x64-setup.exe",
+      "sha256": "248a394b5b82bbde934ce42f90c31b10cb0d5079df950da3070875b10c96c355",
+      "size": 33803083
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.3-windows-arm64-setup.exe",
-      "sha256": "7e27650913ceb7c28732077669574f722e7dd5007911b54244bb01052a48bbfb",
-      "size": 29027052
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.4.4-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.4.4-windows-arm64-setup.exe",
+      "sha256": "cc138a089e4b3c5b84bb735cbd2bff355f26310192e3335d4ffa73a71d014711",
+      "size": 29049115
     }
   }
 }
