@@ -16,13 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.lifedever.com/PouchDesk/en/">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
-<link rel="stylesheet" href="../assets/site.css?v=42c087ff0e">
+<link rel="stylesheet" href="../assets/site.css?v=23f8a876df">
 <script>
   // 不支持 popover 的浏览器（旧版微信内置浏览器等）：语言下拉由 site.js 自己开关，先标出来，样式里一开始就收着
   if (!HTMLElement.prototype.hasOwnProperty('popover')) document.documentElement.classList.add('no-popover');
 </script>
 
-<script src="../assets/site.js?v=42c087ff0e" defer></script>
+<script src="../assets/site.js?v=23f8a876df" defer></script>
 </head>
 <body>
 
@@ -58,11 +58,11 @@
         <div class="dl">
           <a class="btn btn-primary dl-main" href="#download" aria-disabled="true" data-label-mac="Download for macOS" data-label-windows="Download for Windows"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span>Coming soon</span></a>
           <button type="button" class="btn btn-primary dl-more" popovertarget="dl-menu-hero" aria-controls="dl-menu-hero" aria-expanded="false" aria-label="All Versions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <ul id="dl-menu-hero" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple silicon</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
+          <ul id="dl-menu-hero" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple silicon</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="mac-intel" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Intel</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
         </div>
         <a class="btn btn-ghost" href="#features">See features</a>
       </div>
-      <p class="req"><span>Apple silicon · macOS 14 or later</span><i></i><span>Windows 10 or 11</span><i></i><span>iOS / iPadOS 18 or later</span></p>
+      <p class="req"><span>Apple silicon or Intel · macOS 14 or later</span><i></i><span>Windows 10 or 11</span><i></i><span>iOS / iPadOS 18 or later</span></p>
       <p class="wechat-tip" hidden>WeChat can’t download files. Tap ··· at the top right and open this page in your browser.</p>
     </div>
     <div class="wrap">
@@ -191,9 +191,9 @@
         <div class="dl">
           <a class="btn btn-primary dl-main" href="#download" aria-disabled="true" data-label-mac="Download for macOS" data-label-windows="Download for Windows"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span>Coming soon</span></a>
           <button type="button" class="btn btn-primary dl-more" popovertarget="dl-menu-start" aria-controls="dl-menu-start" aria-expanded="false" aria-label="All Versions"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <ul id="dl-menu-start" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple silicon</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
+          <ul id="dl-menu-start" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple silicon</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="mac-intel" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Intel</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
         </div></div>
-        <p class="req"><span>Apple silicon · macOS 14 or later</span><i></i><span>Windows 10 or 11</span><i></i><span>iOS / iPadOS 18 or later</span></p>
+        <p class="req"><span>Apple silicon or Intel · macOS 14 or later</span><i></i><span>Windows 10 or 11</span><i></i><span>iOS / iPadOS 18 or later</span></p>
         <p class="wechat-tip" hidden>WeChat can’t download files. Tap ··· at the top right and open this page in your browser.</p>
         <details class="first-open">
           <summary>Windows says “Windows protected your PC”?<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -207,7 +207,7 @@
     <div class="wrap faq-wrap">
       <h2>FAQ</h2>
       <div class="faq-list">
-        <details name="faq"><summary>What do I need?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>A Mac with Apple silicon running macOS 14 or later, or a PC running Windows 10 or 11 (x64 or ARM64), and an iPhone or iPad running iOS 18 or later.</p></details>
+        <details name="faq"><summary>What do I need?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>A Mac with Apple silicon or an Intel processor running macOS 14 or later, or a PC running Windows 10 or 11 (x64 or ARM64), and an iPhone or iPad running iOS 18 or later.</p></details>
         <details name="faq"><summary>Can other people connect to my computer?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>No. Only devices in My Devices can connect, and a new device needs to be confirmed on one that’s already joined. PouchDesk has no device IDs or access passwords, so strangers can’t connect with a code.</p></details>
         <details name="faq"><summary>What if I lose my phone?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>On any device that’s already joined, remove it from My Devices.</p></details>
         <details name="faq"><summary>Can I use it away from home?<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>Yes. The relay service runs on your own cloud server and installs with one command. Add it on one computer and all your devices share it. A computer that’s always on and reachable from outside can also be the relay.</p></details>

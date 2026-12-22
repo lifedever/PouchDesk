@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.lifedever.com/PouchDesk/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="assets/site.css?v=42c087ff0e">
+<link rel="stylesheet" href="assets/site.css?v=23f8a876df">
 <script>
   // 不支持 popover 的浏览器（旧版微信内置浏览器等）：语言下拉由 site.js 自己开关，先标出来，样式里一开始就收着
   if (!HTMLElement.prototype.hasOwnProperty('popover')) document.documentElement.classList.add('no-popover');
@@ -29,7 +29,7 @@
     if (!chosen && !zh && !/bot|crawl|spider/i.test(navigator.userAgent)) location.replace('en/' + location.hash);
   } catch {}
 </script>
-<script src="assets/site.js?v=42c087ff0e" defer></script>
+<script src="assets/site.js?v=23f8a876df" defer></script>
 </head>
 <body>
 
@@ -65,11 +65,11 @@
         <div class="dl">
           <a class="btn btn-primary dl-main" href="#download" aria-disabled="true" data-label-mac="下载 macOS 版" data-label-windows="下载 Windows 版"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span>即将开放下载</span></a>
           <button type="button" class="btn btn-primary dl-more" popovertarget="dl-menu-hero" aria-controls="dl-menu-hero" aria-expanded="false" aria-label="全部版本"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <ul id="dl-menu-hero" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple 芯片</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
+          <ul id="dl-menu-hero" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple 芯片</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="mac-intel" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Intel</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
         </div>
         <a class="btn btn-ghost" href="#features">了解功能</a>
       </div>
-      <p class="req"><span>Apple 芯片 · macOS 14 及以上</span><i></i><span>Windows 10、11</span><i></i><span>iOS / iPadOS 18 及以上</span></p>
+      <p class="req"><span>Apple 芯片或 Intel · macOS 14 及以上</span><i></i><span>Windows 10、11</span><i></i><span>iOS / iPadOS 18 及以上</span></p>
       <p class="wechat-tip" hidden>微信里无法下载安装包，轻点右上角「…」，在浏览器中打开这个页面。</p>
     </div>
     <div class="wrap">
@@ -198,9 +198,9 @@
         <div class="dl">
           <a class="btn btn-primary dl-main" href="#download" aria-disabled="true" data-label-mac="下载 macOS 版" data-label-windows="下载 Windows 版"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg><span>即将开放下载</span></a>
           <button type="button" class="btn btn-primary dl-more" popovertarget="dl-menu-start" aria-controls="dl-menu-start" aria-expanded="false" aria-label="全部版本"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
-          <ul id="dl-menu-start" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple 芯片</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
+          <ul id="dl-menu-start" class="dl-menu" popover="auto"><li><a href="#download" data-download="mac" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Apple 芯片</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="mac-intel" aria-disabled="true"><span class="dl-os">macOS</span><span class="dl-arch">Intel</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-x64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">x64</span><span class="dl-ver"></span></a></li><li><a href="#download" data-download="windows-arm64" aria-disabled="true"><span class="dl-os">Windows</span><span class="dl-arch">ARM64</span><span class="dl-ver"></span></a></li></ul>
         </div></div>
-        <p class="req"><span>Apple 芯片 · macOS 14 及以上</span><i></i><span>Windows 10、11</span><i></i><span>iOS / iPadOS 18 及以上</span></p>
+        <p class="req"><span>Apple 芯片或 Intel · macOS 14 及以上</span><i></i><span>Windows 10、11</span><i></i><span>iOS / iPadOS 18 及以上</span></p>
         <p class="wechat-tip" hidden>微信里无法下载安装包，轻点右上角「…」，在浏览器中打开这个页面。</p>
         <details class="first-open">
           <summary>Windows 提示「已保护你的电脑」？<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -214,7 +214,7 @@
     <div class="wrap faq-wrap">
       <h2>常见问题</h2>
       <div class="faq-list">
-        <details name="faq"><summary>需要什么设备？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>支持搭载 Apple 芯片的 Mac（macOS 14 及以上）和 Windows 10、11 电脑（x64、ARM64）。iPhone 或 iPad 需要 iOS 18 或 iPadOS 18 及以上版本。</p></details>
+        <details name="faq"><summary>需要什么设备？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>支持搭载 Apple 芯片或 Intel 处理器的 Mac（macOS 14 及以上）和 Windows 10、11 电脑（x64、ARM64）。iPhone 或 iPad 需要 iOS 18 或 iPadOS 18 及以上版本。</p></details>
         <details name="faq"><summary>别人能连上我的电脑吗？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>不能。只有「我的设备」里的设备能连接，新设备加入时，需要在已加入的设备上确认。PouchDesk 没有设备号和访问密码，陌生人无法用号码连接你的电脑。</p></details>
         <details name="faq"><summary>手机丢了怎么办？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>在任意一台已加入的设备上，把它从「我的设备」移除。</p></details>
         <details name="faq"><summary>在外面能用吗？<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><p>能。中继服务部署在自己的云服务器上，一行命令安装。中继服务在一台电脑上添加，所有设备共用。一直开着、能从外面访问的电脑也可以当中继。</p></details>

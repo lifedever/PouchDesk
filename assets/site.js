@@ -56,17 +56,39 @@ for (const more of document.querySelectorAll('.dl-more')) {
   if (menu) dropdown(more, menu, more.closest('.dl'))
 }
 const onWindows = /Windows/i.test(navigator.userAgent)
-const builds = {} // mac / windows-x64 / windows-arm64 → { url, version }
+const builds = {} // mac / mac-intel / windows-x64 / windows-arm64 → { url, version }
 let windowsArm = false
+let macArch
+// Safari can report Intel on Apple silicon. Offer the two named links if unsure.
+function chooseMac(button) {
+  const more = button.closest('.dl').querySelector('.dl-more')
+  button.removeAttribute('aria-disabled')
+  button.removeAttribute('href')
+  button.setAttribute('role', 'button')
+  button.tabIndex = 0
+  button.setAttribute('aria-controls', more.getAttribute('popovertarget'))
+  button.onclick = () => more.click()
+  button.onkeydown = (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault()
+      button.click()
+    }
+  }
+}
 
 function showDownloads() {
   // 只在 Windows 上按架构选：在 Mac（Apple 芯片也是 arm）上看官网、给别的电脑下载 Windows 版时要的是 x64
-  const mine = onWindows ? (windowsArm && builds['windows-arm64'] ? 'windows-arm64' : 'windows-x64') : 'mac'
+  const mine = onWindows ? (windowsArm && builds['windows-arm64'] ? 'windows-arm64' : 'windows-x64') : (macArch === 'x86' && builds['mac-intel'] ? 'mac-intel' : 'mac')
   for (const a of document.querySelectorAll('.dl-main')) {
+    if (!onWindows && builds.mac && builds['mac-intel'] && !macArch) {
+      a.querySelector('span').textContent = a.dataset.labelMac
+      chooseMac(a)
+      continue
+    }
     const build = builds[mine]
     if (!build) continue
     enable(a, build.url)
-    a.querySelector('span').textContent = mine === 'mac' ? a.dataset.labelMac : a.dataset.labelWindows
+    a.querySelector('span').textContent = onWindows ? a.dataset.labelWindows : a.dataset.labelMac
   }
   for (const a of document.querySelectorAll('.dl-menu [data-download]')) {
     const build = builds[a.dataset.download]
@@ -88,9 +110,17 @@ const pick = (entry) => (english ? entry?.fallback : null) ?? entry?.url
 
 const latest = (name) => fetch(new URL(`${name}?t=${Date.now()}`, base), { cache: 'no-store' }).then((r) => (r.ok ? r.json() : null)).catch(() => null)
 
-latest('latest.json').then((info) => {
+latest('latest.json').then(async (info) => {
   const url = pick(info?.checksums?.arm64) ?? info?.downloads?.arm64
   if (!info?.version || !url) return
+  const intel = pick(info.checksums?.x86_64) ?? info.downloads?.x86_64
+  if (intel && !onWindows) {
+    try {
+      const hints = await navigator.userAgentData?.getHighEntropyValues(['architecture'])
+      if (hints?.platform === 'macOS' && ['x86', 'arm'].includes(hints.architecture)) macArch = hints.architecture
+    } catch {}
+  }
+  if (intel) builds['mac-intel'] = { url: intel, version: info.version }
   builds.mac = { url, version: info.version }
   showDownloads()
 })
