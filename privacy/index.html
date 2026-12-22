@@ -6,13 +6,13 @@
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#ffffff">
 <title>PouchDesk 隐私政策</title>
-<meta name="description" content="PouchDesk 不收集个人数据：没有账号、统计和崩溃上报，数据只在你自己的设备之间传输。">
+<meta name="description" content="PouchDesk 手机 App 与电脑客户端如何处理远程连接、购买和测试授权信息。">
 <link rel="canonical" href="https://www.lifedever.com/PouchDesk/privacy/">
 <link rel="alternate" hreflang="zh-Hans" href="https://www.lifedever.com/PouchDesk/privacy/">
 <link rel="alternate" hreflang="en" href="https://www.lifedever.com/PouchDesk/en/privacy/">
 <link rel="alternate" hreflang="x-default" href="https://www.lifedever.com/PouchDesk/privacy/">
 <meta property="og:title" content="PouchDesk 隐私政策">
-<meta property="og:description" content="PouchDesk 不收集个人数据：没有账号、统计和崩溃上报，数据只在你自己的设备之间传输。">
+<meta property="og:description" content="PouchDesk 手机 App 与电脑客户端如何处理远程连接、购买和测试授权信息。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.lifedever.com/PouchDesk/privacy/">
 <link rel="icon" type="image/png" href="../assets/favicon.png">
@@ -56,12 +56,12 @@
 
 <main id="top" class="doc">
   <div class="wrap doc-layout">
-    <aside class="doc-toc" aria-label="本页内容"><p>本页内容</p><nav><a href="#data">数据存放在哪里</a><a href="#connect">连接方式</a><a href="#phone">手机 App 使用的权限</a><a href="#computer">电脑客户端使用的权限</a><a href="#update">检查更新</a><a href="#testflight">TestFlight 测试</a><a href="#changes">政策变更</a><a href="#contact">联系</a></nav></aside>
+    <aside class="doc-toc" aria-label="本页内容"><p>本页内容</p><nav><a href="#data">数据存放在哪里</a><a href="#connect">连接方式</a><a href="#phone">手机 App 使用的权限</a><a href="#computer">电脑客户端使用的权限</a><a href="#update">检查更新</a><a href="#purchases">购买与测试授权</a><a href="#testflight">TestFlight 测试</a><a href="#changes">政策变更</a><a href="#contact">联系</a></nav></aside>
     <article class="doc-body">
       <p class="doc-kicker">隐私政策</p>
       <h1>PouchDesk 隐私政策</h1>
-      <p class="doc-lead">PouchDesk 包括手机 App（iPhone、iPad）和电脑客户端（macOS、Windows）。PouchDesk 不收集、不上传你的个人数据：没有账号，没有统计和崩溃上报，没有广告，也不运营用于连接的服务器。</p>
-      <p>更新日期：2026 年 12 月 16 日</p>
+      <p class="doc-lead">本政策适用于 PouchDesk 手机 App（iPhone、iPad）和电脑客户端（macOS、Windows）。PouchDesk 无需注册账号，不含广告、使用统计或自动崩溃上报。</p>
+      <p>更新日期：2026 年 12 月 22 日</p>
       <h2 id="data">数据存放在哪里</h2>
       <ul class="doc-list"><li>「我的设备」名单和每台设备的身份钥匙存在你自己的设备上，设备之间直接同步，名单由设备签名。</li><li>控制记录和统计（控制时长、流量、连接方式）只存在手机上。</li><li>远程画面、键盘和鼠标操作、剪贴板、文件、终端内容只在你的设备之间传输，不经过我们的服务器。</li><li>保存的电脑密码（用于面容 ID 解锁电脑）只存在手机的钥匙串里，每次使用都要验证面容 ID。</li></ul>
       <h2 id="connect">连接方式</h2>
@@ -72,6 +72,8 @@
       <ul class="doc-list"><li>屏幕录制、辅助功能：把画面发送给你的设备，执行你的设备发来的键盘和鼠标操作。</li><li>文件和文件夹：你的设备浏览、传输这台电脑上的文件时使用。</li><li>只有已加入「我的设备」的设备，并且这台电脑允许控制时，才能查看画面和操作。</li></ul>
       <h2 id="update">检查更新</h2>
       <p>电脑客户端定期从官网读取最新版本信息并下载安装包。官网托管在 GitHub Pages，经 Cloudflare 提供访问，这些服务按各自的政策记录访问日志（如 IP 地址）。可在设置中关闭自动检查更新。</p>
+      <h2 id="purchases">购买与测试授权</h2>
+      <ul class="doc-list"><li>手机 App 通过 Apple 核验购买和测试资格，在「我的设备」内同步签名凭证。手机 App 不向我们的授权服务发送凭证。</li><li>支持辅助续订的电脑客户端在本地订阅到期后，可将 Apple 签名的订阅交易凭证发送到由 Cloudflare Workers 托管的授权服务。凭证包含交易编号、产品、购买和到期时间等信息。服务向 Apple 查询续订结果，并将签名记录返回电脑，不保存交易凭证或查询结果。</li><li>Cloudflare 会处理请求的 IP 地址，用于网络传输和限制请求频率。授权服务不接收设备名单、屏幕内容、文件、剪贴板或终端内容。无法访问该服务时，可在手机 App 中连接电脑，同步订阅。</li><li>电脑客户端从官网获取公开测试版本的有效期。测试安装凭证和买断凭证不会发给授权服务。</li></ul>
       <h2 id="testflight">TestFlight 测试</h2>
       <p>通过 TestFlight 测试时，你在 TestFlight 中提交的反馈、截图和崩溃报告由 Apple 按 TestFlight 的规则提供给开发者。</p>
       <h2 id="changes">政策变更</h2>
