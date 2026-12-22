@@ -1,15 +1,15 @@
 {
-  "version": "0.5.4",
-  "notes_zh": "- **优化** 「远程结束后锁屏」默认开启，最后一个控制设备断开后立即锁屏。移除闲置时间选项，保留原有开关设置。\n- **优化** 可在程序坞或通过 ⌘Tab 切换远程电脑，轻点正在控制的电脑可返回远程窗口。\n- **修复** 控制 Windows 电脑时，指针大小和点击位置可能与画面不一致。",
+  "version": "0.5.5",
+  "notes_zh": "- **优化** 远程窗口顶部为已开启的功能添加背景，方便查看控制、键盘接管和剪贴板同步状态。\n- **修复** 控制 Windows 电脑时，鼠标指针可能重复显示或消失。\n- **修复** 直连画面停滞后，切换到中继可能无法恢复画面。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-arm64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-arm64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.4-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-arm64.dmg",
-      "sha256": "c244e0f145d9479cd68a4ce5a2cf217a2c5d0e35c6457dafcc9b7fffd1d1cd83",
-      "size": 51433630
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.5-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-arm64.dmg",
+      "sha256": "cc5fce0d5017938ea92c08d89c3c504a5449bbdf889284b1bba551cf4c6f240c",
+      "size": 51350432
     }
   }
 }
