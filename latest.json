@@ -1,22 +1,22 @@
 {
-  "version": "0.6.1",
-  "notes_zh": "- **改进** 同一组「我的设备」共享公测资格。电脑都更新后，用 TestFlight 1.0（903）或更高版本连接其中一台即可。\n- **修复** 从程序坞或用 ⌘Tab 切回远程窗口时，窗口没有显示却接管了键盘。\n- **改进** 远程控制 Windows 时，适配屏幕期间显示等待动画。配合 Windows 0.5.1，减少局域网拖动窗口时的延迟和重复光标。\n- **改进** 连接失败时显示原因，可直接重试。",
+  "version": "0.6.2",
+  "notes_zh": "- **改进** 在「文件」窗口上传、下载或管理文件时，如果没有 Pro，会弹窗说明如何购买或同步已有权益。\n- **改进** 远程控制 Windows 时，减少拖动窗口前后光标大小的变化。\n- **修复** 从程序坞或用 ⌘Tab 切回远程桌面时，窗口有时无法显示或接收键盘输入。\n- **修复** 打开远程文件时，连接提示重复显示。\n- **改进** 扫码加入设备后，及时刷新设备的在线状态。\n- **改进** 远程桌面或文件连接超时时，显示失败原因和重试按钮。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.1-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-arm64.dmg",
-      "sha256": "469a4e4c0307e3f3422c08618ab6b3ef0ab3724d71b082bae3e6da3d88df39e6",
-      "size": 51571025
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-arm64.dmg",
+      "sha256": "d2f22b289de3946394534527b66f5413859bd5eac86b77d9b3170f3702acaf1f",
+      "size": 51608401
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.1-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-x86_64.dmg",
-      "sha256": "ebf1ef09370db7fdb5c76afc5be1238835fcd2608ff856616d0405253a170160",
-      "size": 56849608
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-x86_64.dmg",
+      "sha256": "7f29b33696f1f5f9509bfbe4132406c46d42fa6093228ca48fc5b3b00f0bb3ca",
+      "size": 56877821
     }
   }
 }
