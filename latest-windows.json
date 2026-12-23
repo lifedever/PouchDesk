@@ -1,22 +1,22 @@
 {
-  "version": "0.5.3",
-  "notes_zh": "- **改进** 在「文件」窗口上传、下载或管理文件时，如果没有 Pro，会弹窗说明如何购买或同步已有权益。",
+  "version": "0.5.4",
+  "notes_zh": "- **新增** 跨网络连接时，如果对方电脑需要更新，可在连接失败页面选择「远程更新」。更新完成后，点击「重试」。\n- **提示** 如果两台电脑都需要更新，先更新用于发起连接的电脑。跨网络控制仍需要 Pro。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-x64-setup.exe",
-      "sha256": "2bc85601cd274175804b1cbd8aacbed8e24b74b7cd9a4f6cdacb170990e14a56",
-      "size": 34013143
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-x64-setup.exe",
+      "sha256": "b2da1418d654834e0996a7097adc508873237688fe7199130322e0706b676f0f",
+      "size": 34032746
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-arm64-setup.exe",
-      "sha256": "8b30de7dac9547cb027e836bda823b6dbf2a5a2d6c695484a5d47d531f6ee738",
-      "size": 29251092
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-arm64-setup.exe",
+      "sha256": "a2ca5212c5d2d63a52950a2bf7b9edb6d93976efb8939decfab66be231e661ef",
+      "size": 29267998
     }
   }
 }
