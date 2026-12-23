@@ -1,22 +1,22 @@
 {
-  "version": "0.5.4",
-  "notes_zh": "- **新增** 跨网络连接时，如果对方电脑需要更新，可在连接失败页面选择「远程更新」。更新完成后，点击「重试」。\n- **提示** 如果两台电脑都需要更新，先更新用于发起连接的电脑。跨网络控制仍需要 Pro。",
+  "version": "0.5.5",
+  "notes_zh": "- **修复** 检查更新或后台下载期间收到的远程更新请求可能失效。\n- **改进** 官网更新信息读取失败时，自动尝试从官方仓库获取。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-x64-setup.exe",
-      "sha256": "b2da1418d654834e0996a7097adc508873237688fe7199130322e0706b676f0f",
-      "size": 34032746
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-x64-setup.exe",
+      "sha256": "b8c604e47d08e7bde2d96fe7ef302dd6b7cabab9283f17080ad2e2e7ac824190",
+      "size": 34006948
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.4-windows-arm64-setup.exe",
-      "sha256": "a2ca5212c5d2d63a52950a2bf7b9edb6d93976efb8939decfab66be231e661ef",
-      "size": 29267998
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-arm64-setup.exe",
+      "sha256": "31d3b467e271c50ec3f60491d6aa1585c17c4d894448e5eb4c382f3522249ff7",
+      "size": 29260444
     }
   }
 }

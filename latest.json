@@ -1,22 +1,22 @@
 {
-  "version": "0.6.3",
-  "notes_zh": "- **新增** 跨网络连接时，如果对方电脑需要更新，可在连接失败页面选择「远程更新」。更新完成后，点击「重试」。\n- **提示** 如果两台电脑都需要更新，先更新用于发起连接的电脑。跨网络控制仍需要 Pro。\n- **修复** 连接旧版电脑时，跨网络连接先响应可能导致可用的局域网连接被取消。",
+  "version": "0.6.4",
+  "notes_zh": "- **修复** 在远程窗口确认或取消更新时，主窗口可能切到前台。\n- **修复** 检查更新或后台下载期间收到的远程更新请求可能失效。\n- **改进** 官网更新信息读取失败时，自动尝试从官方仓库获取。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-arm64.dmg",
-      "sha256": "3601fc193d436291c4c97e537651894998b65b1916cb4f3ca53b681518d06220",
-      "size": 51633949
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-arm64.dmg",
+      "sha256": "98271e019f7495a367a0b958b35bee447f4c21f285fa31a831b54e532609e6f7",
+      "size": 51636509
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-x86_64.dmg",
-      "sha256": "4a269b14b9e6170bc8a1c564bd190a4a1c6543df4bea8bb7dc603f711b52f993",
-      "size": 56900625
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-x86_64.dmg",
+      "sha256": "7ce57856eb97a759f7a5e5eb94f986feb04725ba01854d28b8b12f10099a2ff4",
+      "size": 56902404
     }
   }
 }
