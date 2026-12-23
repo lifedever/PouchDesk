@@ -1,22 +1,22 @@
 {
-  "version": "0.6.2",
-  "notes_zh": "- **改进** 在「文件」窗口上传、下载或管理文件时，如果没有 Pro，会弹窗说明如何购买或同步已有权益。\n- **改进** 远程控制 Windows 时，减少拖动窗口前后光标大小的变化。\n- **修复** 从程序坞或用 ⌘Tab 切回远程桌面时，窗口有时无法显示或接收键盘输入。\n- **修复** 打开远程文件时，连接提示重复显示。\n- **改进** 扫码加入设备后，及时刷新设备的在线状态。\n- **改进** 远程桌面或文件连接超时时，显示失败原因和重试按钮。",
+  "version": "0.6.3",
+  "notes_zh": "- **新增** 跨网络连接时，如果对方电脑需要更新，可在连接失败页面选择「远程更新」。更新完成后，点击「重试」。\n- **提示** 如果两台电脑都需要更新，先更新用于发起连接的电脑。跨网络控制仍需要 Pro。\n- **修复** 连接旧版电脑时，跨网络连接先响应可能导致可用的局域网连接被取消。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-arm64.dmg",
-      "sha256": "d2f22b289de3946394534527b66f5413859bd5eac86b77d9b3170f3702acaf1f",
-      "size": 51608401
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-arm64.dmg",
+      "sha256": "3601fc193d436291c4c97e537651894998b65b1916cb4f3ca53b681518d06220",
+      "size": 51633949
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-x86_64.dmg",
-      "sha256": "7f29b33696f1f5f9509bfbe4132406c46d42fa6093228ca48fc5b3b00f0bb3ca",
-      "size": 56877821
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-x86_64.dmg",
+      "sha256": "4a269b14b9e6170bc8a1c564bd190a4a1c6543df4bea8bb7dc603f711b52f993",
+      "size": 56900625
     }
   }
 }
