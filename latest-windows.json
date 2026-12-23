@@ -1,22 +1,22 @@
 {
-  "version": "0.5.2",
-  "notes_zh": "- **改进** 远程控制这台电脑时，按屏幕缩放比例调整光标大小，减少拖动窗口前后光标大小的变化。\n- **修复** 打开远程文件时，连接提示重复显示。\n- **改进** 扫码加入设备后，及时刷新设备的在线状态。\n- **改进** 远程桌面或文件连接超时时，显示失败原因和重试按钮。",
+  "version": "0.5.3",
+  "notes_zh": "- **改进** 在「文件」窗口上传、下载或管理文件时，如果没有 Pro，会弹窗说明如何购买或同步已有权益。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.2-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-windows-x64-setup.exe",
-      "sha256": "efcde731688bd76b1c1d28abfa90ba175d77286cccc21ab0384225e1db5aebe5",
-      "size": 34019716
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-x64-setup.exe",
+      "sha256": "2bc85601cd274175804b1cbd8aacbed8e24b74b7cd9a4f6cdacb170990e14a56",
+      "size": 34013143
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.2-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.2-windows-arm64-setup.exe",
-      "sha256": "0b54157b65185fe93b364d1ecda9b6c6ccb83bf9efbb6098ed186b2a005f5642",
-      "size": 29253088
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.3-windows-arm64-setup.exe",
+      "sha256": "8b30de7dac9547cb027e836bda823b6dbf2a5a2d6c695484a5d47d531f6ee738",
+      "size": 29251092
     }
   }
 }
