@@ -1,22 +1,22 @@
 {
-  "version": "0.5.5",
-  "notes_zh": "- **修复** 检查更新或后台下载期间收到的远程更新请求可能失效。\n- **改进** 官网更新信息读取失败时，自动尝试从官方仓库获取。",
+  "version": "0.5.6",
+  "notes_zh": "- **新增** 在远程文件窗口和文件资源管理器之间拷贝、粘贴文件，也可在远程电脑上剪切、移动文件。\n- **新增** 使用标签页同时浏览多个文件夹，输入路径直接前往，常用文件夹可加入收藏。\n- **新增** 支持显示隐藏文件、查看文件和文件夹属性，以及拷贝名称或完整路径。\n- **改进** 传输时遇到同名文件，可选择替换、保留两者或跳过。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-x64-setup.exe",
-      "sha256": "b8c604e47d08e7bde2d96fe7ef302dd6b7cabab9283f17080ad2e2e7ac824190",
-      "size": 34006948
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-x64-setup.exe",
+      "sha256": "2d5175b9f314d6ec0dd8c627b831f75931782a9ad674fe8bd02f401449642211",
+      "size": 34086446
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.5-windows-arm64-setup.exe",
-      "sha256": "31d3b467e271c50ec3f60491d6aa1585c17c4d894448e5eb4c382f3522249ff7",
-      "size": 29260444
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-arm64-setup.exe",
+      "sha256": "a53169fcfcea82c7f81bf47c54dafb2db33b3caff135378efbad01f2d2a5489f",
+      "size": 29317121
     }
   }
 }

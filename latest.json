@@ -1,22 +1,22 @@
 {
-  "version": "0.6.4",
-  "notes_zh": "- **修复** 在远程窗口确认或取消更新时，主窗口可能切到前台。\n- **修复** 检查更新或后台下载期间收到的远程更新请求可能失效。\n- **改进** 官网更新信息读取失败时，自动尝试从官方仓库获取。",
+  "version": "0.6.5",
+  "notes_zh": "- **新增** 在远程文件窗口和访达之间拷贝、粘贴文件，也可在远程电脑上剪切、移动文件。\n- **新增** 使用标签页同时浏览多个文件夹，输入路径直接前往，常用文件夹可加入收藏。\n- **新增** 支持显示隐藏文件、查看文件和文件夹简介，以及拷贝名称或完整路径。\n- **改进** 传输时遇到同名文件，可选择替换、保留两者或跳过。\n- **修复** 切换文件夹后列表可能没有回到顶部，或文件名与表头错位。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-arm64.dmg",
-      "sha256": "98271e019f7495a367a0b958b35bee447f4c21f285fa31a831b54e532609e6f7",
-      "size": 51636509
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.5-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-arm64.dmg",
+      "sha256": "3f2253ba4160362d38b3c742c219d116400c751fe2e3086fcef6e0db69114c37",
+      "size": 51958405
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-x86_64.dmg",
-      "sha256": "7ce57856eb97a759f7a5e5eb94f986feb04725ba01854d28b8b12f10099a2ff4",
-      "size": 56902404
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.5-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-x86_64.dmg",
+      "sha256": "1f30720d8e7fde2f79574394131679f159c0350ce940fb45d40b120451d48ac0",
+      "size": 57276658
     }
   }
 }
