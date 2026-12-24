@@ -1,22 +1,22 @@
 {
-  "version": "0.5.6",
-  "notes_zh": "- **新增** 在远程文件窗口和文件资源管理器之间拷贝、粘贴文件，也可在远程电脑上剪切、移动文件。\n- **新增** 使用标签页同时浏览多个文件夹，输入路径直接前往，常用文件夹可加入收藏。\n- **新增** 支持显示隐藏文件、查看文件和文件夹属性，以及拷贝名称或完整路径。\n- **改进** 传输时遇到同名文件，可选择替换、保留两者或跳过。",
+  "version": "0.5.7",
+  "notes_zh": "- **改进** 远程文件窗口采用新的标签栏和工具栏，可直接前往上一级文件夹、刷新或粘贴文件。\n- **改进** 文件按类型显示图标，优先使用这台电脑上的应用图标。常用文档、图片、压缩包和脚本更容易区分。\n- **修复** 部分名称中带小数点的文件显示了错误的文件类型。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-x64-setup.exe",
-      "sha256": "2d5175b9f314d6ec0dd8c627b831f75931782a9ad674fe8bd02f401449642211",
-      "size": 34086446
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-x64-setup.exe",
+      "sha256": "242c38f7cb148a7ff71df3d95b35ab509d0c2e7b6122602544864fbaeb8c1871",
+      "size": 34112945
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.6-windows-arm64-setup.exe",
-      "sha256": "a53169fcfcea82c7f81bf47c54dafb2db33b3caff135378efbad01f2d2a5489f",
-      "size": 29317121
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-arm64-setup.exe",
+      "sha256": "1bf3eba605a24ff4bbd5aa25b02d903a7e2a69a6cd2d3016f6f4f2e917642282",
+      "size": 29335743
     }
   }
 }
