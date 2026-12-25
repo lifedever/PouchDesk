@@ -1,22 +1,22 @@
 {
-  "version": "0.6.5",
-  "notes_zh": "- **新增** 在远程文件窗口和访达之间拷贝、粘贴文件，也可在远程电脑上剪切、移动文件。\n- **新增** 使用标签页同时浏览多个文件夹，输入路径直接前往，常用文件夹可加入收藏。\n- **新增** 支持显示隐藏文件、查看文件和文件夹简介，以及拷贝名称或完整路径。\n- **改进** 传输时遇到同名文件，可选择替换、保留两者或跳过。\n- **修复** 切换文件夹后列表可能没有回到顶部，或文件名与表头错位。",
+  "version": "0.6.6",
+  "notes_zh": "- **新增** 远程文件窗口可切换列表、图标、紧凑、分栏和画廊视图，支持在当前文件夹内搜索。\n- **改进** 使用方向键按排列位置选择文件，按回车键进入图标或紧凑视图中选中的文件夹。画廊支持使用左右方向键和预览两侧的箭头切换文件。\n- **改进** 分栏视图展开子文件夹时保留上一级的文件和滚动位置。紧凑和分栏视图支持拖动分隔线调整列宽。\n- **改进** 浏览大文件夹时，选中项目后立即显示高亮。向访达粘贴大文件时，可继续浏览其他文件。\n- **新增** 按 ⌘, 打开设置。\n- **改进** 减少远程窗口最小化时的资源占用。\n- **修复** 退出远程窗口后仍显示正在控制的问题。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.6-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.6-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.5-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-arm64.dmg",
-      "sha256": "3f2253ba4160362d38b3c742c219d116400c751fe2e3086fcef6e0db69114c37",
-      "size": 51958405
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.6-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.6-arm64.dmg",
+      "sha256": "a243cad2413eb5fa07e43122278c818eb2e34dabe3c59e1953f80ed7b8a1cc4e",
+      "size": 52287021
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.5-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-x86_64.dmg",
-      "sha256": "1f30720d8e7fde2f79574394131679f159c0350ce940fb45d40b120451d48ac0",
-      "size": 57276658
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.6-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.6-x86_64.dmg",
+      "sha256": "3bf0a51803387a5111f94ad1c6259a301535eb7bfe638b706e733f02584c3746",
+      "size": 57641530
     }
   }
 }

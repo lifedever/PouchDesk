@@ -1,22 +1,22 @@
 {
-  "version": "0.5.7",
-  "notes_zh": "- **改进** 远程文件窗口采用新的标签栏和工具栏，可直接前往上一级文件夹、刷新或粘贴文件。\n- **改进** 文件按类型显示图标，优先使用这台电脑上的应用图标。常用文档、图片、压缩包和脚本更容易区分。\n- **修复** 部分名称中带小数点的文件显示了错误的文件类型。",
+  "version": "0.5.8",
+  "notes_zh": "- **新增** 远程文件窗口可切换列表、图标、紧凑、分栏和画廊视图，支持在当前文件夹内搜索。\n- **改进** 使用方向键按排列位置选择文件，按回车键进入图标或紧凑视图中选中的文件夹。画廊支持使用左右方向键和预览两侧的箭头切换文件。\n- **改进** 分栏视图展开子文件夹时保留上一级的文件和滚动位置。紧凑和分栏视图支持拖动分隔线调整列宽。\n- **改进** 浏览大文件夹时，选中项目后立即显示高亮。向文件资源管理器粘贴大文件时，可继续浏览其他文件。\n- **新增** 按 Ctrl+, 打开设置。\n- **改进** 减少远程窗口最小化时的资源占用。\n- **修复** 退出远程窗口后仍显示正在控制的问题。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.8-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.8-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-x64-setup.exe",
-      "sha256": "242c38f7cb148a7ff71df3d95b35ab509d0c2e7b6122602544864fbaeb8c1871",
-      "size": 34112945
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.8-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.8-windows-x64-setup.exe",
+      "sha256": "4f492f0a0993ad989bd0c15746011219116376a0441be6dbb8206f2d5a22992e",
+      "size": 34186387
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.7-windows-arm64-setup.exe",
-      "sha256": "1bf3eba605a24ff4bbd5aa25b02d903a7e2a69a6cd2d3016f6f4f2e917642282",
-      "size": 29335743
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.5.8-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.5.8-windows-arm64-setup.exe",
+      "sha256": "3f8689be045da0ed96962432f9072a9c10f5cc89c414677887a290853cad35e8",
+      "size": 29398938
     }
   }
 }
