@@ -1,22 +1,22 @@
 {
-  "version": "0.6.7",
-  "notes_zh": "- **修复** 切回全屏远程窗口时，画面偶尔变黑并自动退回桌面的问题。",
+  "version": "0.7.0",
+  "notes_zh": "- **新增** iPhone 和 iPad 可作为无线鼠标使用，支持触控板和体感操作。需搭配 PouchDesk 1.1。\n- **新增** 远程控制工具栏支持查看所有应用、切换窗口和显示桌面。\n- **改进** 远程输入默认使用被控电脑的输入法，保留已选的输入方式。\n- **改进** 文件窗口区分空文件夹、无搜索结果和无最近使用记录，分栏浏览时可从侧栏切换位置。浏览远程 Mac 时可查看磁盘可用空间。\n- **调整** 免费版可加入多台移动设备，最早加入的一台可控制电脑。移除后，下一台可接替使用。\n- **修复** 改善电脑唤醒、重新登录或未连接显示器时的远程画面恢复，避免选中其他会话的虚拟显示器。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.7-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.7-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.0-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.0-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.7-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.7-arm64.dmg",
-      "sha256": "dafc446222f74de82bc8748de0350870cf355cd2a0ba9e1915bcc575b9eee2ff",
-      "size": 52287439
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.0-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.0-arm64.dmg",
+      "sha256": "55ef517016ecba760adad7299a399cd2464705d1642025c53ee24284eba3a174",
+      "size": 52430936
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.7-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.7-x86_64.dmg",
-      "sha256": "ae41a6ffb16025d0ee87af7a443caf453e48f70f8be3cbaacdfc9e9c7d7785fc",
-      "size": 57644521
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.0-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.0-x86_64.dmg",
+      "sha256": "4511c36382abb673b18f434f91af660a8957545fc31219e00627747a3bc43df9",
+      "size": 57778520
     }
   }
 }
