@@ -1,22 +1,22 @@
 {
-  "version": "0.6.0",
-  "notes_zh": "- **新增** iPhone 和 iPad 可作为无线鼠标使用，支持触控板和体感操作。需搭配 PouchDesk 1.1。\n- **新增** 远程控制工具栏支持查看所有应用、切换窗口和显示桌面。\n- **改进** 远程输入默认使用被控电脑的输入法，保留已选的输入方式。\n- **改进** 文件窗口区分空文件夹、无搜索结果和无最近使用记录，分栏浏览时可从侧栏切换位置。浏览远程 Mac 时可查看磁盘可用空间。\n- **调整** 免费版可加入多台移动设备，最早加入的一台可控制电脑。移除后，下一台可接替使用。\n- **修复** 结束远程控制后，尚未发送的文字不会继续输入。",
+  "version": "0.6.1",
+  "notes_zh": "- **改进** 支持根据已签名的设备名单识别开发者设备组的 Pro 授权。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.0-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.0-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.0-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.0-windows-x64-setup.exe",
-      "sha256": "6c9fadf89f9855a9a5bb05c3920082f5e0c4bee33aeafa7c737b660ede861b13",
-      "size": 34241497
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-x64-setup.exe",
+      "sha256": "033a91f8a08a4ca9a7e655ea2b75b6ce8096a5b260177d6c3ce74a891fbd7709",
+      "size": 34239840
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.0-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.0-windows-arm64-setup.exe",
-      "sha256": "4801084946a8f72dfaaf28e144d61112efcdd2c6c60815b2508cd2c999de2ca0",
-      "size": 29451905
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-arm64-setup.exe",
+      "sha256": "940234fdca818b1a42ef3949ca6ef227b760ffc0075d16dd24b0c5a78e8eb39b",
+      "size": 29449582
     }
   }
 }
