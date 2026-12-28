@@ -1,22 +1,22 @@
 {
-  "version": "0.7.1",
-  "notes_zh": "- **修复** 长时间远程控制时，保持屏幕唤醒的请求可能持续累积。\n- **改进** 支持根据已签名的设备名单识别开发者设备组的 Pro 授权。",
+  "version": "0.7.2",
+  "notes_zh": "- **修复** 在主显示器打开 PouchDesk 时，其他显示器上的远程窗口可能消失。\n- **修复** 将文件拖到远程访达时，可能在「下载」中多出一份副本。\n- **改进** 拖入的文件夹会解压到当前目录。遇到同名项目时跳过并保留原有内容，可在「投放结果」中逐项查看保存位置。\n- **改进** 手机连接电脑时同步检查更新，及时显示或撤下新版提示。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.1-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.1-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.1-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.1-arm64.dmg",
-      "sha256": "dc478ee3a720fc67c4a0b183cdd8c4a3dd19bbeff00439819a95970426d2dda1",
-      "size": 52448404
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.2-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-arm64.dmg",
+      "sha256": "2a1efad2075e83a0480a50b2640fe6df8ac0f923283674f563bd9efd19e7c543",
+      "size": 52506721
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.1-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.1-x86_64.dmg",
-      "sha256": "c8eec0b8b04a0cdcab4d1539cccab1983fb9a201664f91e0c0e1c6201514aa60",
-      "size": 57801083
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.2-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-x86_64.dmg",
+      "sha256": "28890b8ba788b709e5b56bbc0c46d170815866d47e1dd7930756c17c314bc445",
+      "size": 57858549
     }
   }
 }
