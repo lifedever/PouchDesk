@@ -1,22 +1,22 @@
 {
-  "version": "0.6.1",
-  "notes_zh": "- **改进** 支持根据已签名的设备名单识别开发者设备组的 Pro 授权。",
+  "version": "0.6.2",
+  "notes_zh": "- **修复** 将文件拖到远程资源管理器时，可能在「下载」中多出一份副本。\n- **改进** 拖入的文件夹会解压到当前目录。遇到同名项目时跳过并保留原有内容，可在「投放结果」中逐项查看保存位置。\n- **改进** 手机连接电脑时同步检查更新，及时显示或撤下新版提示。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-x64-setup.exe",
-      "sha256": "033a91f8a08a4ca9a7e655ea2b75b6ce8096a5b260177d6c3ce74a891fbd7709",
-      "size": 34239840
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-x64-setup.exe",
+      "sha256": "671ca3af6d56063d37c27eece8806c798505c7b05809ccfdd768d3b14069db88",
+      "size": 34273864
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.1-windows-arm64-setup.exe",
-      "sha256": "940234fdca818b1a42ef3949ca6ef227b760ffc0075d16dd24b0c5a78e8eb39b",
-      "size": 29449582
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-arm64-setup.exe",
+      "sha256": "3c60e740e39ef93dc56d7733f939ce42dda644e835861ca5b111e0ae57fcc60c",
+      "size": 29458710
     }
   }
 }
