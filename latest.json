@@ -1,22 +1,22 @@
 {
-  "version": "0.7.2",
-  "notes_zh": "- **修复** 在主显示器打开 PouchDesk 时，其他显示器上的远程窗口可能消失。\n- **修复** 将文件拖到远程访达时，可能在「下载」中多出一份副本。\n- **改进** 拖入的文件夹会解压到当前目录。遇到同名项目时跳过并保留原有内容，可在「投放结果」中逐项查看保存位置。\n- **改进** 手机连接电脑时同步检查更新，及时显示或撤下新版提示。",
+  "version": "0.7.3",
+  "notes_zh": "- **改进** 远程输入中文时，及时释放已松开的 Fn 和其他修饰键，减少误触系统快捷键导致的输入中断。\n- **修复** 控制 Windows 电脑时，使用组合键或鼠标快捷键后松开 Command 或 Option，可能意外打开开始菜单或激活菜单栏。\n- **改进** 移动鼠标和拖放时同步修饰键状态，保留按住 Fn 使用方向键和功能键的操作。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.3-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.3-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.2-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-arm64.dmg",
-      "sha256": "2a1efad2075e83a0480a50b2640fe6df8ac0f923283674f563bd9efd19e7c543",
-      "size": 52506721
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.3-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.3-arm64.dmg",
+      "sha256": "46da676d68217a0e469a6cf2fe242db8e6afccccfcfa3d1afa8a4b0da1fb72d6",
+      "size": 52492568
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.2-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.2-x86_64.dmg",
-      "sha256": "28890b8ba788b709e5b56bbc0c46d170815866d47e1dd7930756c17c314bc445",
-      "size": 57858549
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.3-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.3-x86_64.dmg",
+      "sha256": "f3392e73039bd23556663d03f105c1dcc0c139e7851dec73237c8f6f7afdd8d7",
+      "size": 57879765
     }
   }
 }
