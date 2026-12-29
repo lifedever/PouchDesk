@@ -1,22 +1,22 @@
 {
-  "version": "0.6.2",
-  "notes_zh": "- **修复** 将文件拖到远程资源管理器时，可能在「下载」中多出一份副本。\n- **改进** 拖入的文件夹会解压到当前目录。遇到同名项目时跳过并保留原有内容，可在「投放结果」中逐项查看保存位置。\n- **改进** 手机连接电脑时同步检查更新，及时显示或撤下新版提示。",
+  "version": "0.6.3",
+  "notes_zh": "- **修复** 远程控制时，松开 Ctrl、Alt 或 Shift 后，后续输入或鼠标操作可能仍带有修饰键。\n- **改进** 拖动时按下修饰键，即使没有继续移动鼠标，放下时也会同步按键状态。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-x64-setup.exe",
-      "sha256": "671ca3af6d56063d37c27eece8806c798505c7b05809ccfdd768d3b14069db88",
-      "size": 34273864
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-x64-setup.exe",
+      "sha256": "ec5dcda5d6f4c639ba69ae136b81b883409ef7df4c957ade64b27bad65c20d33",
+      "size": 34271835
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.2-windows-arm64-setup.exe",
-      "sha256": "3c60e740e39ef93dc56d7733f939ce42dda644e835861ca5b111e0ae57fcc60c",
-      "size": 29458710
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-arm64-setup.exe",
+      "sha256": "7acb53e744d9e64e370cd5d5107266b764dcd013f5b26841cca984c32536b1b7",
+      "size": 29447746
     }
   }
 }
