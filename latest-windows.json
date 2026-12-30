@@ -1,22 +1,22 @@
 {
-  "version": "0.6.3",
-  "notes_zh": "- **修复** 远程控制时，松开 Ctrl、Alt 或 Shift 后，后续输入或鼠标操作可能仍带有修饰键。\n- **改进** 拖动时按下修饰键，即使没有继续移动鼠标，放下时也会同步按键状态。",
+  "version": "0.6.4",
+  "notes_zh": "- **改进** 远程控制有多台显示器的电脑时，单独查看一块屏幕，分辨率可随窗口大小自动调整。分窗口查看时，每个窗口独立适配。查看全部屏幕时保留原有比例。\n- **改进** 连续切换「自动适配」时，以最后一次选择为准。适配失败后，可在原窗口大小下重试。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-x64-setup.exe",
-      "sha256": "ec5dcda5d6f4c639ba69ae136b81b883409ef7df4c957ade64b27bad65c20d33",
-      "size": 34271835
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-x64-setup.exe",
+      "sha256": "b94a4c51bb1b00deb5da2b0fc26cea177912d1127fbd45a44687783a75c51a1d",
+      "size": 34314073
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.3-windows-arm64-setup.exe",
-      "sha256": "7acb53e744d9e64e370cd5d5107266b764dcd013f5b26841cca984c32536b1b7",
-      "size": 29447746
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-arm64-setup.exe",
+      "sha256": "dfb72a5abb6e9346d1fd6e8c009d6a18d6f80e5d1a89e5e312e99425ec713fc3",
+      "size": 29464640
     }
   }
 }
