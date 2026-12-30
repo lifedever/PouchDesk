@@ -1,22 +1,22 @@
 {
-  "version": "0.6.4",
-  "notes_zh": "- **改进** 远程控制有多台显示器的电脑时，单独查看一块屏幕，分辨率可随窗口大小自动调整。分窗口查看时，每个窗口独立适配。查看全部屏幕时保留原有比例。\n- **改进** 连续切换「自动适配」时，以最后一次选择为准。适配失败后，可在原窗口大小下重试。",
+  "version": "0.6.5",
+  "notes_zh": "- **新增** 键盘默认使用「智能模式」。可直接在远程窗口中打字，用 Alt+Tab 切换本机应用。升级前关闭过自动接管的电脑也会使用智能模式。如需仅在本机使用键盘，可选择「交还本机」。\n- **改进** 远程窗口和全屏工具栏随宽度显示更多常用操作。剪贴板和声音同步开启时，图标显示为蓝色。\n- **改进** 「显示器」菜单始终可见。查看全部屏幕或分窗口查看时，可直接选择一块屏幕切换到单屏。",
   "downloads": {
-    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-x64-setup.exe",
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-arm64-setup.exe"
+    "x64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-windows-x64-setup.exe",
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-windows-arm64-setup.exe"
   },
   "checksums": {
     "x64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-x64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-x64-setup.exe",
-      "sha256": "b94a4c51bb1b00deb5da2b0fc26cea177912d1127fbd45a44687783a75c51a1d",
-      "size": 34314073
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.5-windows-x64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-windows-x64-setup.exe",
+      "sha256": "702f690b3786f9a7a5ebd2185d46d7bbb03eaf63b69b455449b08538aa92ccaf",
+      "size": 34309121
     },
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-arm64-setup.exe",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.4-windows-arm64-setup.exe",
-      "sha256": "dfb72a5abb6e9346d1fd6e8c009d6a18d6f80e5d1a89e5e312e99425ec713fc3",
-      "size": 29464640
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.6.5-windows-arm64-setup.exe",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.6.5-windows-arm64-setup.exe",
+      "sha256": "ad643ef741dcaf0a8fba1284ec5518818bb7d36dd06fd32fd55409bccc5513a3",
+      "size": 29465627
     }
   }
 }
