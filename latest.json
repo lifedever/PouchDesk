@@ -1,22 +1,22 @@
 {
-  "version": "0.7.4",
-  "notes_zh": "- **改进** 远程控制有多台显示器的电脑时，单独查看一块屏幕，分辨率可随窗口大小自动调整。分窗口查看时，每个窗口独立适配。查看全部屏幕时保留原有比例。\n- **修复** 从手机轻点 Chrome 地址栏或其他输入框时，键盘有时不会自动弹出。",
+  "version": "0.7.5",
+  "notes_zh": "- **新增** 键盘默认使用「智能模式」。可直接在远程窗口中打字，用 ⌘Tab 切换本机应用。升级前关闭过自动接管的电脑也会使用智能模式。如需仅在本机使用键盘，可选择「交还本机」。\n- **改进** 远程窗口和全屏工具栏随宽度显示更多常用操作。剪贴板和声音同步开启时，图标显示为蓝色。\n- **改进** 「显示器」菜单始终可见。查看全部屏幕或分窗口查看时，可直接选择一块屏幕切换到单屏。\n- **新增** 程序坞中可预览远程桌面。锁屏、断开连接或需要验证时，预览自动隐藏。\n- **优化** 减少连接统计更新时的界面刷新，降低远程窗口长时间打开时的处理开销。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.4-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.4-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.4-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.4-arm64.dmg",
-      "sha256": "f73e5925eb1177e363f869ad6ee74c4a64d43d55c249d44249ddd68cd5870037",
-      "size": 52505735
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.5-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-arm64.dmg",
+      "sha256": "c476815bf39c0a4cc0980e9eeb553a2a8bb9d5adce1a557f557abc796aaeaaf4",
+      "size": 52526106
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.4-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.4-x86_64.dmg",
-      "sha256": "2382105555282dfb101bc4306652f17fb6513a5625ce125e9fbdc0de56e16f0c",
-      "size": 57908001
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.5-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-x86_64.dmg",
+      "sha256": "48b5f9b03996c7587b4c3e83c9a0290085abd28f33d1c5b60245898377e217ce",
+      "size": 57990196
     }
   }
 }
