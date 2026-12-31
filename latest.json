@@ -1,22 +1,22 @@
 {
-  "version": "0.7.5",
-  "notes_zh": "- **新增** 键盘默认使用「智能模式」。可直接在远程窗口中打字，用 ⌘Tab 切换本机应用。升级前关闭过自动接管的电脑也会使用智能模式。如需仅在本机使用键盘，可选择「交还本机」。\n- **改进** 远程窗口和全屏工具栏随宽度显示更多常用操作。剪贴板和声音同步开启时，图标显示为蓝色。\n- **改进** 「显示器」菜单始终可见。查看全部屏幕或分窗口查看时，可直接选择一块屏幕切换到单屏。\n- **新增** 程序坞中可预览远程桌面。锁屏、断开连接或需要验证时，预览自动隐藏。\n- **优化** 减少连接统计更新时的界面刷新，降低远程窗口长时间打开时的处理开销。",
+  "version": "0.7.6",
+  "notes_zh": "- **新增** 在「我的设备」中，点按电脑卡片或列表行的「更多」即可锁屏、睡眠、注销、重启或关机。观看模式下也可使用电源操作，无需切换到控制模式。\n- **改进** 「更多」和右键菜单为各项操作显示图标。将指针移到「更多」上时，按钮会高亮显示。\n- **修复** 其他设备正在控制电脑时，电源操作会提示占用原因。跨网络操作需要 Pro 时，保留设备预览。",
   "downloads": {
-    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-arm64.dmg",
-    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-x86_64.dmg"
+    "arm64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.6-arm64.dmg",
+    "x86_64": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.6-x86_64.dmg"
   },
   "checksums": {
     "arm64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.5-arm64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-arm64.dmg",
-      "sha256": "c476815bf39c0a4cc0980e9eeb553a2a8bb9d5adce1a557f557abc796aaeaaf4",
-      "size": 52526106
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.6-arm64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.6-arm64.dmg",
+      "sha256": "ca49d05d6c1fd734ae2cfe1c8a22f333c2dc90fa705ce4dbad434b59cffe901a",
+      "size": 52529751
     },
     "x86_64": {
-      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.5-x86_64.dmg",
-      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.5-x86_64.dmg",
-      "sha256": "48b5f9b03996c7587b4c3e83c9a0290085abd28f33d1c5b60245898377e217ce",
-      "size": 57990196
+      "url": "https://lifeapp.oss-cn-beijing.aliyuncs.com/PouchDesk/downloads/PouchDesk-0.7.6-x86_64.dmg",
+      "fallback": "https://www.lifedever.com/PouchDesk/downloads/PouchDesk-0.7.6-x86_64.dmg",
+      "sha256": "ec08ff1f143d6de827b97df4600d43ad24c186df772c929a7b5c8db44d470a55",
+      "size": 57979180
     }
   }
 }
